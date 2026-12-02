@@ -1,0 +1,5195 @@
+{
+  "asset_class": "coin",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02 16:55 UTC",
+  "version": "0.1.0",
+  "universe_size": 31,
+  "us_count": 0,
+  "kr_count": 0,
+  "macro": {
+    "BTC_DOMINANCE": {
+      "name": "BTC 도미넌스 (%)",
+      "value": 57.73110898011563,
+      "change": 0.0
+    },
+    "TOTAL_MCAP": {
+      "name": "전체 시총 ($T)",
+      "value": 2.0967461903736546,
+      "change": -0.039099039383330335
+    },
+    "ETH_BTC": {
+      "name": "ETH/BTC",
+      "value": 0.027979382821245385,
+      "change": 0.006906807690960118
+    }
+  },
+  "theme_rankings": [
+    {
+      "theme_key": "ai",
+      "theme_name": "AI 코인 (시대 흐름 1)",
+      "tagline": "🤖 크립토 버전 AI 베팅 — 분산 컴퓨팅·에이전트",
+      "why_now": "AI Capex 사이클의 크립토 노출. 미국 AI 주식 테마와 동행 흐름.",
+      "risk": "내러티브 의존도 큼. 실수요 검증 아직 미흡. 알트 변동성 폭.",
+      "composite_return": -0.1574950104293425,
+      "avg_return_1w": 0.012572454607762129,
+      "avg_return_1m": -0.13881125009783352,
+      "avg_return_3m": -0.3524741559084591,
+      "cap_leader": {
+        "ticker": "NEAR",
+        "name": "NEAR"
+      },
+      "momentum_leader": {
+        "ticker": "TAO",
+        "name": "Bittensor"
+      },
+      "member_count": 2
+    },
+    {
+      "theme_key": "real_usage",
+      "theme_name": "실사용 코인 (사람들이 진짜 씀)",
+      "tagline": "👥 진짜 쓰는 코인 — DAU 기반",
+      "why_now": "거버넌스보단 실제 트래픽·결제 사용처. TON·BNB 일일 활성 유저 검증.",
+      "risk": "투기 대비 변동성 낮지만 폭발력도 작음. 환희장에서 underperform.",
+      "composite_return": -0.16692609442066944,
+      "avg_return_1w": 0.0020557937060399767,
+      "avg_return_1m": -0.18095629510279965,
+      "avg_return_3m": -0.3172010483045386,
+      "cap_leader": {
+        "ticker": "BNB",
+        "name": "BNB"
+      },
+      "momentum_leader": {
+        "ticker": "BNB",
+        "name": "BNB"
+      },
+      "member_count": 2
+    },
+    {
+      "theme_key": "bitcoin_eth",
+      "theme_name": "비트·이더 (시장 방향성 기준)",
+      "tagline": "🥇 시장 방향성 기준 — 비트는 디지털 금, 이더는 인프라",
+      "why_now": "BTC ETF 자금 유입, ETH 스테이킹 + L2 매출. 알트 사이클의 출발점.",
+      "risk": "거시 유동성·금리에 직접 노출. ETF 자금 흐름이 단기 방향성을 좌우.",
+      "composite_return": -0.17765051386300446,
+      "avg_return_1w": -0.009374785948314812,
+      "avg_return_1m": -0.18807307370549425,
+      "avg_return_3m": -0.33202949532104103,
+      "cap_leader": {
+        "ticker": "BTC",
+        "name": "Bitcoin"
+      },
+      "momentum_leader": {
+        "ticker": "BTC",
+        "name": "Bitcoin"
+      },
+      "member_count": 2
+    },
+    {
+      "theme_key": "rwa",
+      "theme_name": "RWA (시대 흐름 2)",
+      "tagline": "🏛 온체인 금융 — 국채·부동산·주식의 토큰화",
+      "why_now": "기관 자금 유입 가장 빠른 영역. BlackRock·Franklin 등 진입.",
+      "risk": "규제 의존적. 거시 금리 환경 변화 시 단기 자금 이탈 가능.",
+      "composite_return": -0.1782382090643491,
+      "avg_return_1w": 0.012687912588846273,
+      "avg_return_1m": -0.1569107711480734,
+      "avg_return_3m": -0.39760091460591207,
+      "cap_leader": {
+        "ticker": "LINK",
+        "name": "Chainlink"
+      },
+      "momentum_leader": {
+        "ticker": "LINK",
+        "name": "Chainlink"
+      },
+      "member_count": 3
+    },
+    {
+      "theme_key": "etf_candidates",
+      "theme_name": "ETF 후보 + L2 (기관 수요)",
+      "tagline": "📈 ETF 승인 후보 + 이더 L2 — 기관 매집 영역",
+      "why_now": "SOL·LTC ETF 가능성 + L2 거래량 회복. 다음 cycle 메이저 후보.",
+      "risk": "ETF 미승인 시 단기 조정. L2는 fee market 경쟁 심화.",
+      "composite_return": -0.1945004708957321,
+      "avg_return_1w": 0.031265030144381284,
+      "avg_return_1m": -0.2026775269775838,
+      "avg_return_3m": -0.40936323049337664,
+      "cap_leader": {
+        "ticker": "XRP",
+        "name": "XRP"
+      },
+      "momentum_leader": {
+        "ticker": "XRP",
+        "name": "XRP"
+      },
+      "member_count": 4
+    },
+    {
+      "theme_key": "defi_revenue",
+      "theme_name": "DeFi 매출 실체 (꿈→증명)",
+      "tagline": "💰 DeFi 매출 실체 — 꿈→증명 전환",
+      "why_now": "실제 매출 + 토큰 보유자 환원. P/S 가시화로 밸류에이션 재평가 단계.",
+      "risk": "스마트컨트랙트 위험 + 규제. 매출은 시장 변동성에 큰 폭으로 변동.",
+      "composite_return": -0.19850285970250464,
+      "avg_return_1w": 0.02681717495783703,
+      "avg_return_1m": -0.19175598331488206,
+      "avg_return_3m": -0.4328187295463431,
+      "cap_leader": {
+        "ticker": "UNI",
+        "name": "Uniswap"
+      },
+      "momentum_leader": {
+        "ticker": "UNI",
+        "name": "Uniswap"
+      },
+      "member_count": 4
+    },
+    {
+      "theme_key": "l1_ecosystem",
+      "theme_name": "L1 생태계 (이미 커진 생태계)",
+      "tagline": "🌐 검증된 L1 — 이더 외 실수요 입증된 체인들",
+      "why_now": "솔라나 압도적 점유 + 신흥 L1(Sui·Aptos)도 자금 유입. 생태계 prop value 확보.",
+      "risk": "L1 간 경쟁 격화. 사용자·개발자 이탈 시 멀티플 빠르게 축소.",
+      "composite_return": -0.23283106922617103,
+      "avg_return_1w": -0.0038958176206484265,
+      "avg_return_1m": -0.24663802284429773,
+      "avg_return_3m": -0.443357049340858,
+      "cap_leader": {
+        "ticker": "AVAX",
+        "name": "Avalanche"
+      },
+      "momentum_leader": {
+        "ticker": "AVAX",
+        "name": "Avalanche"
+      },
+      "member_count": 3
+    },
+    {
+      "theme_key": "depin",
+      "theme_name": "DePIN / InfraFi (Messari Theses 2026 핵심)",
+      "tagline": "🛰 분산 물리 인프라 — GPU·전력·통신의 토큰화",
+      "why_now": "토큰 가격은 하락했지만 매출 폭증 중. AI Capex 사이클의 크립토 노출 직접.",
+      "risk": "토큰 인플레이션 압력 + 사용자 보상 의존. 베어 마켓에서 매도 압력 큼.",
+      "composite_return": -0.2450816479752962,
+      "avg_return_1w": -0.06418831414856534,
+      "avg_return_1m": -0.22623115674597008,
+      "avg_return_3m": -0.4511089701077952,
+      "cap_leader": {
+        "ticker": "FIL",
+        "name": "Filecoin"
+      },
+      "momentum_leader": {
+        "ticker": "FIL",
+        "name": "Filecoin"
+      },
+      "member_count": 3
+    }
+  ],
+  "verdicts": [
+    {
+      "ticker": "NEAR",
+      "name": "NEAR",
+      "country": "CRYPTO",
+      "tier": "supporting",
+      "theme": "ai",
+      "theme_short": "AI",
+      "note": "NEAR AI, BlackRock 관련 루머",
+      "coingecko_id": "near",
+      "scores": {
+        "short": 53.676975752628515,
+        "mid": 62.334431486722195,
+        "long": 59.0,
+        "composite": 58.836294958509896
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "NEAR: 정량 종합 59점, 라벨 HOLD. 단기 54 / 중기 62 / 장기 59. (LLM 미연결 — 정량 요약만 표기)",
+        "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
+        "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
+        "next_trigger": "다음 어닝 발표"
+      },
+      "metrics": {
+        "last_close": 3.1190966333220813,
+        "rsi14": 38.95720833065892,
+        "ma50": 3.8804311512966283,
+        "ma200": 2.8178555731837718,
+        "vol_z20": -0.006215735420837344,
+        "ret_5d": 0.02356668419351382,
+        "ret_20d": -0.13005433828188706,
+        "ret_60d": -0.3350634426502659
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0566,
+        "atr_pct": 0.0283,
+        "entry_price": 3.1191,
+        "stop_price": 2.9424,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 2.8315013638593785,
+        "entry_low": 2.8178555731837718,
+        "entry_high": 2.8451471545349847,
+        "stop_loss": 2.6853635902940995,
+        "stop_pct": 0.05161140850241052,
+        "targets": [
+          {
+            "price": 4.480718,
+            "rr": 11.29,
+            "label": "T1",
+            "weight": 0.703,
+            "count": 2
+          }
+        ],
+        "confidence": 71,
+        "rationale": "진입 zone에 2개 시그널 합류 — 일봉 200MA, Swing Low. 현재가 대비 +9.2% 위치. T1 $4.481 (R:R 11.3)",
+        "invalidation": "진입가 $2.832 아래 손절가 $2.685 일봉 종가 마감 시 plan 폐기.",
+        "actionable": true,
+        "atr_pct": 0.028318452095868075,
+        "zones": [
+          {
+            "center": 2.8315013638593785,
+            "low": 2.8178555731837718,
+            "high": 2.8451471545349847,
+            "weight": 1.366,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 2.817856,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 2.845147,
+                "weight": 0.516,
+                "age_days": 11
+              }
+            ]
+          },
+          {
+            "center": 2.1903524885106105,
+            "low": 2.1903524885106105,
+            "high": 2.1903524885106105,
+            "weight": 0.95,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 2.190352,
+                "weight": 0.95,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 4.480718203949377,
+            "low": 4.461436407898754,
+            "high": 4.5,
+            "weight": 0.703,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 4.461436,
+                "weight": 0.403,
+                "age_days": 54
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $4.50",
+                "price": 4.5,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 2.00707477594173,
+            "low": 2.0,
+            "high": 2.0141495518834596,
+            "weight": 0.609,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 2.01415,
+                "weight": 0.309,
+                "age_days": 100
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $2.00",
+                "price": 2.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 59.45098410200023,
+            "last_close": 3.1190966333220813,
+            "ma_50": 2.1903524885106105,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "neutral",
+            "rsi": 38.95720833065892,
+            "last_close": 3.1190966333220813,
+            "ma_50": 3.8804311512966283,
+            "ma_200": 2.8178555731837718,
+            "note": "혼조"
+          }
+        ],
+        "bias_score": 0,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": true
+    },
+    {
+      "ticker": "JUP",
+      "name": "Jupiter",
+      "country": "CRYPTO",
+      "tier": "momentum",
+      "theme": "defi_revenue",
+      "theme_short": "DeFi",
+      "note": "솔라나 DEX 1위",
+      "coingecko_id": "jupiter-exchange-solana",
+      "scores": {
+        "short": 52.52045933422897,
+        "mid": 61.78632563324667,
+        "long": 48.5,
+        "composite": 54.15532880519358
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "Jupiter: 정량 종합 54점, 라벨 HOLD. 단기 53 / 중기 62 / 장기 48. (LLM 미연결 — 정량 요약만 표기)",
+        "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
+        "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
+        "next_trigger": "다음 어닝 발표"
+      },
+      "metrics": {
+        "last_close": 0.2392732974726056,
+        "rsi14": 41.64790994745249,
+        "ma50": 0.26350529276533075,
+        "ma200": 0.23296303363173138,
+        "vol_z20": -1.2388524983183242,
+        "ret_5d": 0.011455285343561217,
+        "ret_20d": -0.06209219731796367,
+        "ret_60d": -0.24102555971977646
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0831,
+        "atr_pct": 0.0415,
+        "entry_price": 0.2393,
+        "stop_price": 0.2194,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.23356252206815503,
+        "entry_low": 0.23296303363173138,
+        "entry_high": 0.23416201050457872,
+        "stop_loss": 0.21805546843465945,
+        "stop_pct": 0.06639358701979817,
+        "targets": [
+          {
+            "price": 0.262254,
+            "rr": 1.85,
+            "label": "T1",
+            "weight": 1.1,
+            "count": 2
+          },
+          {
+            "price": 0.276287,
+            "rr": 2.76,
+            "label": "T2",
+            "weight": 0.852,
+            "count": 2
+          }
+        ],
+        "confidence": 88,
+        "rationale": "진입 zone에 2개 시그널 합류 — 일봉 200MA, Fib 0.618. 현재가 대비 +2.4% 위치. T1 $0.2623 (R:R 1.9), T2 $0.2763 (R:R 2.8)",
+        "invalidation": "진입가 $0.2336 아래 손절가 $0.2181 일봉 종가 마감 시 plan 폐기.",
+        "actionable": true,
+        "atr_pct": 0.04153567031099986,
+        "zones": [
+          {
+            "center": 0.23356252206815503,
+            "low": 0.23296303363173138,
+            "high": 0.23416201050457872,
+            "weight": 1.45,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 0.232963,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "fib_0_618",
+                "label": "Fib 0.618",
+                "price": 0.234162,
+                "weight": 0.6,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.2622538305188971,
+            "low": 0.2610023682724635,
+            "high": 0.26350529276533075,
+            "weight": 1.1,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_daily",
+                "label": "일봉 50MA",
+                "price": 0.263505,
+                "weight": 0.65,
+                "age_days": 0
+              },
+              {
+                "kind": "fib_0_5",
+                "label": "Fib 0.5",
+                "price": 0.261002,
+                "weight": 0.45,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.20977955728189246,
+            "low": 0.20977955728189246,
+            "high": 0.20977955728189246,
+            "weight": 0.95,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 0.20978,
+                "weight": 0.95,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.27628652547424265,
+            "low": 0.275,
+            "high": 0.2775730509484853,
+            "weight": 0.852,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (고점 기준)",
+                "price": 0.277573,
+                "weight": 0.552,
+                "age_days": 53
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $0.28",
+                "price": 0.275,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 50.02066865963187,
+            "last_close": 0.2392732974726056,
+            "ma_50": 0.20977955728189246,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "neutral",
+            "rsi": 41.64790994745249,
+            "last_close": 0.2392732974726056,
+            "ma_50": 0.26350529276533075,
+            "ma_200": 0.23296303363173138,
+            "note": "혼조"
+          }
+        ],
+        "bias_score": 0,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": true
+    },
+    {
+      "ticker": "HYPE",
+      "name": "Hyperliquid",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "defi_revenue",
+      "theme_short": "DeFi",
+      "note": "Perp DEX 1위 + Prediction Markets 진입, 일매출 폭증",
+      "coingecko_id": "hyperliquid",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 59.0,
+        "composite": 53.6
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "Hyperliquid: 정량 종합 54점, 라벨 HOLD. 단기 55 / 중기 50 / 장기 59. (LLM 미연결 — 정량 요약만 표기)",
+        "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
+        "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
+        "next_trigger": "다음 어닝 발표"
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": true
+    },
+    {
+      "ticker": "FET",
+      "name": "Fetch.ai (ASI)",
+      "country": "CRYPTO",
+      "tier": "supporting",
+      "theme": "ai",
+      "theme_short": "AI",
+      "note": "AI 에이전트, ASI 토큰 통합",
+      "coingecko_id": "artificial-superintelligence-alliance",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "Fetch.ai (ASI): 정량 종합 50점, 라벨 HOLD. 단기 50 / 중기 50 / 장기 50. (LLM 미연결 — 정량 요약만 표기)",
+        "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
+        "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
+        "next_trigger": "다음 어닝 발표"
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": true
+    },
+    {
+      "ticker": "IO",
+      "name": "io.net",
+      "country": "CRYPTO",
+      "tier": "momentum",
+      "theme": "depin",
+      "theme_short": "DePIN",
+      "note": "GPU 분산 컴퓨트, AI Capex 직결",
+      "coingecko_id": "io-net",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "io.net: 정량 종합 50점, 라벨 HOLD. 단기 50 / 중기 50 / 장기 50. (LLM 미연결 — 정량 요약만 표기)",
+        "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
+        "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
+        "next_trigger": "다음 어닝 발표"
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": true
+    },
+    {
+      "ticker": "UNI",
+      "name": "Uniswap",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "defi_revenue",
+      "theme_short": "DeFi",
+      "note": "DEX 1위, 수수료 분배 도입 진행",
+      "coingecko_id": "uniswap",
+      "scores": {
+        "short": 52.41716618824171,
+        "mid": 48.7322876791643,
+        "long": 48.5,
+        "composite": 49.56059223476794
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 4.858283070397794,
+        "rsi14": 39.272152624683144,
+        "ma50": 6.234564441746084,
+        "ma200": 5.062397145341559,
+        "vol_z20": -0.9801541443969202,
+        "ret_5d": 0.04362113626845465,
+        "ret_20d": -0.2205556250072408,
+        "ret_60d": -0.4571063188014237
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0623,
+        "atr_pct": 0.0311,
+        "entry_price": 4.8583,
+        "stop_price": 4.5557,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 4.586577315707064,
+        "entry_low": 4.586577315707064,
+        "entry_high": 4.586577315707064,
+        "stop_loss": 4.3596441201460525,
+        "stop_pct": 0.049477678002693336,
+        "targets": [
+          {
+            "price": 5.062397,
+            "rr": 2.1,
+            "label": "T1",
+            "weight": 0.85,
+            "count": 1
+          },
+          {
+            "price": 6.270709,
+            "rr": 7.42,
+            "label": "T2",
+            "weight": 1.1,
+            "count": 2
+          },
+          {
+            "price": 7.582981,
+            "rr": 13.2,
+            "label": "T3",
+            "weight": 0.971,
+            "count": 2
+          }
+        ],
+        "confidence": 77,
+        "rationale": "진입 zone에 1개 시그널 합류 — 주봉 50MA. 현재가 대비 +5.6% 위치. T1 $5.062 (R:R 2.1), T2 $6.271 (R:R 7.4)",
+        "invalidation": "진입가 $4.587 아래 손절가 $4.36 일봉 종가 마감 시 plan 폐기.",
+        "actionable": false,
+        "atr_pct": 0.031140383310000713,
+        "zones": [
+          {
+            "center": 6.2707086591896735,
+            "low": 6.234564441746084,
+            "high": 6.306852876633263,
+            "weight": 1.1,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_daily",
+                "label": "일봉 50MA",
+                "price": 6.234564,
+                "weight": 0.65,
+                "age_days": 0
+              },
+              {
+                "kind": "fib_0_5",
+                "label": "Fib 0.5",
+                "price": 6.306853,
+                "weight": 0.45,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 7.582980854508249,
+            "low": 7.544938601305935,
+            "high": 7.621023107710563,
+            "weight": 0.971,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (고점 기준)",
+                "price": 7.544939,
+                "weight": 0.501,
+                "age_days": 70
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 7.621023,
+                "weight": 0.471,
+                "age_days": 27
+              }
+            ]
+          },
+          {
+            "center": 4.586577315707064,
+            "low": 4.586577315707064,
+            "high": 4.586577315707064,
+            "weight": 0.95,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 4.586577,
+                "weight": 0.95,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 5.062397145341559,
+            "low": 5.062397145341559,
+            "high": 5.062397145341559,
+            "weight": 0.85,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 5.062397,
+                "weight": 0.85,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 4.483975691280108,
+            "low": 4.467951382560217,
+            "high": 4.5,
+            "weight": 0.816,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 4.467951,
+                "weight": 0.516,
+                "age_days": 11
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $4.50",
+                "price": 4.5,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 6.479943102089622,
+            "low": 6.459886204179243,
+            "high": 6.5,
+            "weight": 0.755,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 6.459886,
+                "weight": 0.455,
+                "age_days": 33
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $6.50",
+                "price": 6.5,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 7.260612110608792,
+            "low": 7.230058355429331,
+            "high": 7.291165865788254,
+            "weight": 0.685,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "fib_0_382",
+                "label": "Fib 0.382",
+                "price": 7.230058,
+                "weight": 0.35,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 7.291166,
+                "weight": 0.335,
+                "age_days": 86
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 50.77075599447673,
+            "last_close": 4.858283070397794,
+            "ma_50": 4.586577315707064,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "neutral",
+            "rsi": 39.272152624683144,
+            "last_close": 4.858283070397794,
+            "ma_50": 6.234564441746084,
+            "ma_200": 5.062397145341559,
+            "note": "혼조"
+          }
+        ],
+        "bias_score": 0,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "ARB",
+      "name": "Arbitrum",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "etf_candidates",
+      "theme_short": "ETF",
+      "note": "L2 1위, TVL·매출 안정",
+      "coingecko_id": "arbitrum",
+      "scores": {
+        "short": 52.62855904686409,
+        "mid": 51.8265482610404,
+        "long": 42.5,
+        "composite": 48.29643165308016
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.1184610539356634,
+        "rsi14": 32.63480932845707,
+        "ma50": 0.15185263801343676,
+        "ma200": 0.1236475776110978,
+        "vol_z20": -0.10108543378625989,
+        "ret_5d": 0.04717442495329527,
+        "ret_20d": -0.21920648803202702,
+        "ret_60d": -0.3952211071639018
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0525,
+        "atr_pct": 0.0262,
+        "entry_price": 0.1185,
+        "stop_price": 0.1122,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.026240216906737085,
+        "zones": [
+          {
+            "center": 0.12639515937103032,
+            "low": 0.12639515937103032,
+            "high": 0.12639515937103032,
+            "weight": 0.95,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 0.126395,
+                "weight": 0.95,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.1540330361309043,
+            "low": 0.15383672260600267,
+            "high": 0.1542293496558059,
+            "weight": 0.905,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 0.154229,
+                "weight": 0.455,
+                "age_days": 33
+              },
+              {
+                "kind": "fib_0_5",
+                "label": "Fib 0.5",
+                "price": 0.153837,
+                "weight": 0.45,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.1236475776110978,
+            "low": 0.1236475776110978,
+            "high": 0.1236475776110978,
+            "weight": 0.85,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 0.123648,
+                "weight": 0.85,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.17381475435106591,
+            "low": 0.17297965910687385,
+            "high": 0.174649849595258,
+            "weight": 0.834,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 0.17465,
+                "weight": 0.484,
+                "age_days": 22
+              },
+              {
+                "kind": "fib_0_382",
+                "label": "Fib 0.382",
+                "price": 0.17298,
+                "weight": 0.35,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.18041131447806974,
+            "low": 0.18,
+            "high": 0.18082262895613946,
+            "weight": 0.801,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (고점 기준)",
+                "price": 0.180823,
+                "weight": 0.501,
+                "age_days": 70
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $0.18",
+                "price": 0.18,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 54.64183341594273,
+            "last_close": 0.1184610539356634,
+            "ma_50": 0.12639515937103032,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "neutral",
+            "rsi": 32.63480932845707,
+            "last_close": 0.1184610539356634,
+            "ma_50": 0.15185263801343676,
+            "ma_200": 0.1236475776110978,
+            "note": "혼조"
+          }
+        ],
+        "bias_score": 0,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "RNDR",
+      "name": "Render",
+      "country": "CRYPTO",
+      "tier": "momentum",
+      "theme": "ai",
+      "theme_short": "AI",
+      "note": "GPU 분산 렌더링·AI 컴퓨트",
+      "coingecko_id": "render-token",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 42.5,
+        "composite": 47.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "WLD",
+      "name": "Worldcoin",
+      "country": "CRYPTO",
+      "tier": "momentum",
+      "theme": "ai",
+      "theme_short": "AI",
+      "note": "Sam Altman 프로젝트, AI ID",
+      "coingecko_id": "worldcoin-wld",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 42.5,
+        "composite": 47.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "SOL",
+      "name": "Solana",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "l1_ecosystem",
+      "theme_short": "L1",
+      "note": "ETF 후보, 밈+DeFi 생태계 폭발",
+      "coingecko_id": "solana",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 42.5,
+        "composite": 47.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "ADA",
+      "name": "Cardano",
+      "country": "CRYPTO",
+      "tier": "supporting",
+      "theme": "etf_candidates",
+      "theme_short": "ETF",
+      "note": "ETF 후보, 학계 기반",
+      "coingecko_id": "cardano",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 42.5,
+        "composite": 47.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "AAVE",
+      "name": "Aave",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "defi_revenue",
+      "theme_short": "DeFi",
+      "note": "렌딩 1위, GHO 스테이블코인",
+      "coingecko_id": "aave",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 42.5,
+        "composite": 47.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "AKT",
+      "name": "Akash",
+      "country": "CRYPTO",
+      "tier": "supporting",
+      "theme": "depin",
+      "theme_short": "DePIN",
+      "note": "오픈소스 클라우드, AWS 대안",
+      "coingecko_id": "akash-network",
+      "scores": {
+        "short": 45.47425132696928,
+        "mid": 45.55893033451609,
+        "long": 48.5,
+        "composite": 46.71418844882295
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.4731396856714799,
+        "rsi14": 40.296791244003636,
+        "ma50": 0.5945100831037496,
+        "ma200": 0.6104409469823407,
+        "vol_z20": -1.3844396034083892,
+        "ret_5d": -0.05817183601482023,
+        "ret_20d": -0.20468627489158842,
+        "ret_60d": -0.280573465694388
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0595,
+        "atr_pct": 0.0297,
+        "entry_price": 0.4731,
+        "stop_price": 0.445,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.02972761581859243,
+        "zones": [
+          {
+            "center": 0.5964780718784554,
+            "low": 0.5945100831037496,
+            "high": 0.6000000000000001,
+            "weight": 1.289,
+            "count": 3,
+            "signals": [
+              {
+                "kind": "ma_50_daily",
+                "label": "일봉 50MA",
+                "price": 0.59451,
+                "weight": 0.65,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 0.594924,
+                "weight": 0.339,
+                "age_days": 84
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $0.60",
+                "price": 0.6,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.5345580142969727,
+            "low": 0.5345580142969727,
+            "high": 0.5345580142969727,
+            "weight": 0.95,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 0.534558,
+                "weight": 0.95,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.6104409469823407,
+            "low": 0.6104409469823407,
+            "high": 0.6104409469823407,
+            "weight": 0.85,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 0.610441,
+                "weight": 0.85,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.4974099504612653,
+            "low": 0.4948199009225306,
+            "high": 0.5,
+            "weight": 0.653,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 0.49482,
+                "weight": 0.353,
+                "age_days": 77
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $0.50",
+                "price": 0.5,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 42.54070268340216,
+            "last_close": 0.4731396856714799,
+            "ma_50": 0.5345580142969727,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 40.296791244003636,
+            "last_close": 0.4731396856714799,
+            "ma_50": 0.5945100831037496,
+            "ma_200": 0.6104409469823407,
+            "note": "가격이 50/200MA 아래 + 데드 크로스"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "ENA",
+      "name": "Ethena",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "defi_revenue",
+      "theme_short": "DeFi",
+      "note": "USDe 합성달러, DeFi 매출 1위급",
+      "coingecko_id": "ethena",
+      "scores": {
+        "short": 52.22885732595488,
+        "mid": 47.0,
+        "long": 42.5,
+        "composite": 46.50721433148872
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.1065634406996763,
+        "rsi14": 36.94144722559678,
+        "ma50": 0.1544690663410735,
+        "ma200": 0.13136534181252202,
+        "vol_z20": -0.8739726340689343,
+        "ret_5d": 0.06340940408249818,
+        "ret_20d": -0.26766451512680145,
+        "ret_60d": -0.5412580159964995
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.059,
+        "atr_pct": 0.0295,
+        "entry_price": 0.1066,
+        "stop_price": 0.1003,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.029484163733247488,
+        "zones": [
+          {
+            "center": 0.13137491430867795,
+            "low": 0.13136534181252202,
+            "high": 0.1313844868048339,
+            "weight": 1.8,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 0.131384,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 0.131365,
+                "weight": 0.85,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.1882312185084894,
+            "low": 0.18805971736207588,
+            "high": 0.18840271965490288,
+            "weight": 0.939,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (고점 기준)",
+                "price": 0.188403,
+                "weight": 0.515,
+                "age_days": 65
+              },
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 0.18806,
+                "weight": 0.424,
+                "age_days": 45
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 38.53953938650025,
+            "last_close": 0.1065634406996763,
+            "ma_50": 0.1313844868048339,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "neutral",
+            "rsi": 36.94144722559678,
+            "last_close": 0.1065634406996763,
+            "ma_50": 0.1544690663410735,
+            "ma_200": 0.13136534181252202,
+            "note": "혼조"
+          }
+        ],
+        "bias_score": 0,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "BNB",
+      "name": "BNB",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "real_usage",
+      "theme_short": "실사용",
+      "note": "거래소 + BSC, 일거래량 1위급",
+      "coingecko_id": "binancecoin",
+      "scores": {
+        "short": 52.42999827977111,
+        "mid": 46.2955739289015,
+        "long": 42.5,
+        "composite": 46.310950445058296
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 563.8637894142922,
+        "rsi14": 34.851189431065094,
+        "ma50": 659.212775459803,
+        "ma200": 651.3301790592285,
+        "vol_z20": 0.28801019918798054,
+        "ret_5d": 0.018548184865482265,
+        "ret_20d": -0.16989643854011993,
+        "ret_60d": -0.2658405938066799
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0276,
+        "atr_pct": 0.0138,
+        "entry_price": 563.8638,
+        "stop_price": 548.3083,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.013793665762955955,
+        "zones": [
+          {
+            "center": 668.7234981970021,
+            "low": 668.0620553735446,
+            "high": 669.3849410204596,
+            "weight": 1.4,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 668.062055,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "fib_0_5",
+                "label": "Fib 0.5",
+                "price": 669.384941,
+                "weight": 0.45,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 700.2187675657755,
+            "low": 700.0,
+            "high": 700.6499552309942,
+            "weight": 1.148,
+            "count": 3,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (고점 기준)",
+                "price": 700.649955,
+                "weight": 0.498,
+                "age_days": 71
+              },
+              {
+                "kind": "fib_0_382",
+                "label": "Fib 0.382",
+                "price": 700.006347,
+                "weight": 0.35,
+                "age_days": 0
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $700",
+                "price": 700.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 651.3301790592285,
+            "low": 651.3301790592285,
+            "high": 651.3301790592285,
+            "weight": 0.85,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 651.330179,
+                "weight": 0.85,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 797.5910025223402,
+            "low": 795.1820050446804,
+            "high": 800.0,
+            "weight": 0.693,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 795.182005,
+                "weight": 0.393,
+                "age_days": 58
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $800",
+                "price": 800.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 27.808151778344012,
+            "last_close": 563.8637894142922,
+            "ma_50": 668.0620553735446,
+            "ma_200": null,
+            "note": "혼조 · RSI 과매도"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "neutral",
+            "rsi": 34.851189431065094,
+            "last_close": 563.8637894142922,
+            "ma_50": 659.212775459803,
+            "ma_200": 651.3301790592285,
+            "note": "혼조"
+          }
+        ],
+        "bias_score": 0,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "LINK",
+      "name": "Chainlink",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "rwa",
+      "theme_short": "RWA",
+      "note": "오라클·CCIP, 모든 RWA 인프라",
+      "coingecko_id": "chainlink",
+      "scores": {
+        "short": 51.06111461698795,
+        "mid": 45.06268525901044,
+        "long": 42.5,
+        "composite": 45.53721849490064
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 8.958439179782596,
+        "rsi14": 43.32903847804418,
+        "ma50": 10.551036287812751,
+        "ma200": 10.030743898318223,
+        "vol_z20": 0.34866631218586613,
+        "ret_5d": -0.03360199640576278,
+        "ret_20d": -0.12035142250895647,
+        "ret_60d": -0.3504983672045009
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.043,
+        "atr_pct": 0.0215,
+        "entry_price": 8.9584,
+        "stop_price": 8.5732,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 8.030500795710488,
+        "entry_low": 8.0,
+        "entry_high": 8.061001591420974,
+        "stop_loss": 7.7110502421894145,
+        "stop_pct": 0.039779655297675645,
+        "targets": [
+          {
+            "price": 10.006722,
+            "rr": 6.19,
+            "label": "T1",
+            "weight": 2.1,
+            "count": 3
+          },
+          {
+            "price": 10.940911,
+            "rr": 9.11,
+            "label": "T2",
+            "weight": 0.653,
+            "count": 2
+          },
+          {
+            "price": 11.996176,
+            "rr": 12.41,
+            "label": "T3",
+            "weight": 0.605,
+            "count": 2
+          }
+        ],
+        "confidence": 64,
+        "rationale": "진입 zone에 2개 시그널 합류 — 라운드 $8.00, Swing Low. 현재가 대비 +10.4% 위치. T1 $10.01 (R:R 6.2), T2 $10.94 (R:R 9.1)",
+        "invalidation": "진입가 $8.031 아래 손절가 $7.711 일봉 종가 마감 시 plan 폐기.",
+        "actionable": false,
+        "atr_pct": 0.02150298372382302,
+        "zones": [
+          {
+            "center": 10.006721582585524,
+            "low": 9.989420849438348,
+            "high": 10.030743898318223,
+            "weight": 2.1,
+            "count": 3,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 9.989421,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 10.030744,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $10",
+                "price": 10.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 8.990230686722215,
+            "low": 8.980461373444431,
+            "high": 9.0,
+            "weight": 1.004,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (저점 기준)",
+                "price": 8.980461,
+                "weight": 0.704,
+                "age_days": 11
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $9.00",
+                "price": 9.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 10.940910732428534,
+            "low": 10.88182146485707,
+            "high": 11.0,
+            "weight": 0.653,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 10.881821,
+                "weight": 0.353,
+                "age_days": 77
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $11",
+                "price": 11.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 11.996175885179188,
+            "low": 11.992351770358374,
+            "high": 12.0,
+            "weight": 0.605,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 11.992352,
+                "weight": 0.305,
+                "age_days": 102
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $12",
+                "price": 12.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 8.030500795710488,
+            "low": 8.0,
+            "high": 8.061001591420974,
+            "weight": 0.572,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "round_number",
+                "label": "라운드 $8.00",
+                "price": 8.0,
+                "weight": 0.3,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 8.061002,
+                "weight": 0.272,
+                "age_days": 122
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 34.639269056825796,
+            "last_close": 8.958439179782596,
+            "ma_50": 9.989420849438348,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "neutral",
+            "rsi": 43.32903847804418,
+            "last_close": 8.958439179782596,
+            "ma_50": 10.551036287812751,
+            "ma_200": 10.030743898318223,
+            "note": "혼조"
+          }
+        ],
+        "bias_score": 0,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "BTC",
+      "name": "Bitcoin",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "bitcoin_eth",
+      "theme_short": "비트·이더",
+      "note": "ETF 자금 유입, 디지털 금 내러티브",
+      "coingecko_id": "bitcoin",
+      "scores": {
+        "short": 50.43268742379628,
+        "mid": 45.0,
+        "long": 42.5,
+        "composite": 45.35817185594907
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 59851.531510750436,
+        "rsi14": 30.948678446672815,
+        "ma50": 72423.15514744763,
+        "ma200": 71413.35421956645,
+        "vol_z20": -0.8212325252214983,
+        "ret_5d": -0.010888482871375893,
+        "ret_20d": -0.1909155373053969,
+        "ret_60d": -0.2917520723847098
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0316,
+        "atr_pct": 0.0158,
+        "entry_price": 59851.5315,
+        "stop_price": 57962.6932,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.015779365279315102,
+        "zones": [
+          {
+            "center": 72772.84332167474,
+            "low": 72423.15514744763,
+            "high": 73313.95880040736,
+            "weight": 2.05,
+            "count": 3,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 73313.9588,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "ma_50_daily",
+                "label": "일봉 50MA",
+                "price": 72423.155147,
+                "weight": 0.65,
+                "age_days": 0
+              },
+              {
+                "kind": "fib_0_5",
+                "label": "Fib 0.5",
+                "price": 72581.416017,
+                "weight": 0.45,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 75709.14622336136,
+            "low": 75590.24471973324,
+            "high": 75889.03248714616,
+            "weight": 1.2,
+            "count": 3,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (고점 기준)",
+                "price": 75648.161463,
+                "weight": 0.498,
+                "age_days": 71
+              },
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 75590.24472,
+                "weight": 0.353,
+                "age_days": 77
+              },
+              {
+                "kind": "fib_0_382",
+                "label": "Fib 0.382",
+                "price": 75889.032487,
+                "weight": 0.35,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 60009.671162267536,
+            "low": 60000.0,
+            "high": 60019.342324535064,
+            "weight": 1.004,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (저점 기준)",
+                "price": 60019.342325,
+                "weight": 0.704,
+                "age_days": 11
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $60,000",
+                "price": 60000.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 69636.89977359613,
+            "low": 69273.79954719226,
+            "high": 70000.0,
+            "weight": 0.9,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "fib_0_618",
+                "label": "Fib 0.618",
+                "price": 69273.799547,
+                "weight": 0.6,
+                "age_days": 0
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $70,000",
+                "price": 70000.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 71413.35421956645,
+            "low": 71413.35421956645,
+            "high": 71413.35421956645,
+            "weight": 0.85,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 71413.35422,
+                "weight": 0.85,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 24.662271890987782,
+            "last_close": 59851.531510750436,
+            "ma_50": 73313.95880040736,
+            "ma_200": null,
+            "note": "혼조 · RSI 과매도"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "neutral",
+            "rsi": 30.948678446672815,
+            "last_close": 59851.531510750436,
+            "ma_50": 72423.15514744763,
+            "ma_200": 71413.35421956645,
+            "note": "혼조"
+          }
+        ],
+        "bias_score": 0,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "AVAX",
+      "name": "Avalanche",
+      "country": "CRYPTO",
+      "tier": "supporting",
+      "theme": "l1_ecosystem",
+      "theme_short": "L1",
+      "note": "RWA 서브넷 인프라",
+      "coingecko_id": "avalanche-2",
+      "scores": {
+        "short": 50.89100913834621,
+        "mid": 42.67204094760601,
+        "long": 42.5,
+        "composite": 44.65796661624866
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 6.4962218595324375,
+        "rsi14": 28.907044960215316,
+        "ma50": 8.156552398817709,
+        "ma200": 7.84442684130331,
+        "vol_z20": -1.074456864352405,
+        "ret_5d": -0.01373329207446028,
+        "ret_20d": -0.23689305031723085,
+        "ret_60d": -0.39831125343258966
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0414,
+        "atr_pct": 0.0207,
+        "entry_price": 6.4962,
+        "stop_price": 6.227,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.020719293838707818,
+        "zones": [
+          {
+            "center": 8.768176019439181,
+            "low": 8.747984497599601,
+            "high": 8.78836754127876,
+            "weight": 1.4,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 8.788368,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "fib_0_5",
+                "label": "Fib 0.5",
+                "price": 8.747984,
+                "weight": 0.45,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 8.04943261077678,
+            "low": 8.0,
+            "high": 8.074275746115342,
+            "weight": 1.237,
+            "count": 3,
+            "signals": [
+              {
+                "kind": "fib_0_618",
+                "label": "Fib 0.618",
+                "price": 8.074022,
+                "weight": 0.6,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 8.074276,
+                "weight": 0.337,
+                "age_days": 85
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $8.00",
+                "price": 8.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 7.840467377891978,
+            "low": 7.836507914480645,
+            "high": 7.84442684130331,
+            "weight": 1.155,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 7.844427,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 7.836508,
+                "weight": 0.305,
+                "age_days": 102
+              }
+            ]
+          },
+          {
+            "center": 8.958047628245753,
+            "low": 8.916095256491506,
+            "high": 9.0,
+            "weight": 0.843,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (고점 기준)",
+                "price": 8.916095,
+                "weight": 0.543,
+                "age_days": 56
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $9.00",
+                "price": 9.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 43.94547263357547,
+            "last_close": 6.4962218595324375,
+            "ma_50": 8.78836754127876,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "neutral",
+            "rsi": 28.907044960215316,
+            "last_close": 6.4962218595324375,
+            "ma_50": 8.156552398817709,
+            "ma_200": 7.84442684130331,
+            "note": "혼조 · RSI 과매도"
+          }
+        ],
+        "bias_score": 0,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "TAO",
+      "name": "Bittensor",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "ai",
+      "theme_short": "AI",
+      "note": "분산 AI 학습 네트워크, AI 코인 대장",
+      "coingecko_id": "bittensor",
+      "scores": {
+        "short": 52.13970720325602,
+        "mid": 41.093360160902876,
+        "long": 42.5,
+        "composite": 44.417602857130014
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 184.0472236381344,
+        "rsi14": 37.57629547085949,
+        "ma50": 223.83304617387293,
+        "ma200": 231.63657784372,
+        "vol_z20": -0.322103672296545,
+        "ret_5d": 0.0015782250220104377,
+        "ret_20d": -0.14756816191377997,
+        "ret_60d": -0.3698848691666523
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0422,
+        "atr_pct": 0.0211,
+        "entry_price": 184.0472,
+        "stop_price": 176.2823,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 180.32374209257233,
+        "entry_low": 180.0,
+        "entry_high": 180.64748418514463,
+        "stop_loss": 174.17628894452315,
+        "stop_pct": 0.03409120217177657,
+        "targets": [
+          {
+            "price": 218.925212,
+            "rr": 6.28,
+            "label": "T1",
+            "weight": 0.653,
+            "count": 2
+          },
+          {
+            "price": 233.537617,
+            "rr": 8.66,
+            "label": "T2",
+            "weight": 2.4,
+            "count": 3
+          },
+          {
+            "price": 267.959056,
+            "rr": 14.26,
+            "label": "T3",
+            "weight": 0.753,
+            "count": 2
+          }
+        ],
+        "confidence": 72,
+        "rationale": "진입 zone에 2개 시그널 합류 — Swing Low, 라운드 $180. 현재가 대비 +2.0% 위치. T1 $218.9 (R:R 6.3), T2 $233.5 (R:R 8.7)",
+        "invalidation": "진입가 $180.3 아래 손절가 $174.2 일봉 종가 마감 시 plan 폐기.",
+        "actionable": false,
+        "atr_pct": 0.02109498834178618,
+        "zones": [
+          {
+            "center": 233.53761675548205,
+            "low": 231.63657784372,
+            "high": 234.63475586462772,
+            "weight": 2.4,
+            "count": 3,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 234.634756,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 231.636578,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "fib_0_618",
+                "label": "Fib 0.618",
+                "price": 234.341517,
+                "weight": 0.6,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 180.32374209257233,
+            "low": 180.0,
+            "high": 180.64748418514463,
+            "weight": 0.816,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 180.647484,
+                "weight": 0.516,
+                "age_days": 11
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $180",
+                "price": 180.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 267.95905615181783,
+            "low": 267.51374598222696,
+            "high": 268.4043663214087,
+            "weight": 0.753,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 268.404366,
+                "weight": 0.403,
+                "age_days": 54
+              },
+              {
+                "kind": "fib_0_382",
+                "label": "Fib 0.382",
+                "price": 267.513746,
+                "weight": 0.35,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 218.9252121157047,
+            "low": 217.85042423140942,
+            "high": 220.0,
+            "weight": 0.653,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 217.850424,
+                "weight": 0.353,
+                "age_days": 77
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $220",
+                "price": 220.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 36.132757249965614,
+            "last_close": 184.0472236381344,
+            "ma_50": 234.63475586462772,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 37.57629547085949,
+            "last_close": 184.0472236381344,
+            "ma_50": 223.83304617387293,
+            "ma_200": 231.63657784372,
+            "note": "가격이 50/200MA 아래 + 데드 크로스"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "ETH",
+      "name": "Ethereum",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "bitcoin_eth",
+      "theme_short": "비트·이더",
+      "note": "ETF 승인 + 스테이킹 + L2 매출",
+      "coingecko_id": "ethereum",
+      "scores": {
+        "short": 50.726180296097525,
+        "mid": 40.972257706366875,
+        "long": 42.5,
+        "composite": 44.02183527125278
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 1674.654034801267,
+        "rsi14": 32.94152937590633,
+        "ma50": 2084.884611378512,
+        "ma200": 2094.462641066841,
+        "vol_z20": -0.9234766920035036,
+        "ret_5d": -0.007861089025253731,
+        "ret_20d": -0.1852306101055916,
+        "ret_60d": -0.3723069182573723
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0371,
+        "atr_pct": 0.0185,
+        "entry_price": 1674.654,
+        "stop_price": 1612.556,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.018540564719234324,
+        "zones": [
+          {
+            "center": 2089.673626222677,
+            "low": 2084.884611378512,
+            "high": 2094.462641066841,
+            "weight": 1.5,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 2094.462641,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "ma_50_daily",
+                "label": "일봉 50MA",
+                "price": 2084.884611,
+                "weight": 0.65,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 2202.2507944560175,
+            "low": 2200.0,
+            "high": 2204.5015889120345,
+            "weight": 1.25,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 2204.501589,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $2,200",
+                "price": 2200.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 19.51231884805452,
+            "last_close": 1674.654034801267,
+            "ma_50": 2204.5015889120345,
+            "ma_200": null,
+            "note": "혼조 · RSI 과매도"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 32.94152937590633,
+            "last_close": 1674.654034801267,
+            "ma_50": 2084.884611378512,
+            "ma_200": 2094.462641066841,
+            "note": "가격이 50/200MA 아래 + 데드 크로스"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "ONDO",
+      "name": "Ondo",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "rwa",
+      "theme_short": "RWA",
+      "note": "BlackRock·국채 토큰화 1위",
+      "coingecko_id": "ondo-finance",
+      "scores": {
+        "short": 50.95617214919196,
+        "mid": 32.07589423430218,
+        "long": 48.5,
+        "composite": 43.365606019303755
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.28085118774834067,
+        "rsi14": 28.210259718499245,
+        "ma50": 0.3646798806706598,
+        "ma200": 0.3756620254774925,
+        "vol_z20": -1.0840765456116355,
+        "ret_5d": -0.02251496165179201,
+        "ret_20d": -0.21672319072873758,
+        "ret_60d": -0.43023418769866606
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0365,
+        "atr_pct": 0.0182,
+        "entry_price": 0.2809,
+        "stop_price": 0.2706,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.018228271651567932,
+        "zones": [
+          {
+            "center": 0.3420564661892238,
+            "low": 0.34043427943469434,
+            "high": 0.34367865294375327,
+            "weight": 1.275,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 0.343679,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 0.340434,
+                "weight": 0.325,
+                "age_days": 91
+              }
+            ]
+          },
+          {
+            "center": 0.397697203937003,
+            "low": 0.39614407792072637,
+            "high": 0.4,
+            "weight": 1.205,
+            "count": 3,
+            "signals": [
+              {
+                "kind": "fib_0_618",
+                "label": "Fib 0.618",
+                "price": 0.396144,
+                "weight": 0.6,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 0.396948,
+                "weight": 0.305,
+                "age_days": 102
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $0.40",
+                "price": 0.4,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.43281581037567984,
+            "low": 0.43272201321149134,
+            "high": 0.43290960753986835,
+            "weight": 0.965,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (고점 기준)",
+                "price": 0.43291,
+                "weight": 0.515,
+                "age_days": 65
+              },
+              {
+                "kind": "fib_0_5",
+                "label": "Fib 0.5",
+                "price": 0.432722,
+                "weight": 0.45,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.3756620254774925,
+            "low": 0.3756620254774925,
+            "high": 0.3756620254774925,
+            "weight": 0.85,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 0.375662,
+                "weight": 0.85,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 39.401678902459544,
+            "last_close": 0.28085118774834067,
+            "ma_50": 0.34367865294375327,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 28.210259718499245,
+            "last_close": 0.28085118774834067,
+            "ma_50": 0.3646798806706598,
+            "ma_200": 0.3756620254774925,
+            "note": "가격이 50/200MA 아래 + 데드 크로스 · RSI 과매도"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "SUI",
+      "name": "Sui",
+      "country": "CRYPTO",
+      "tier": "momentum",
+      "theme": "l1_ecosystem",
+      "theme_short": "L1",
+      "note": "Move 기반 신흥 L1, TVL 급증",
+      "coingecko_id": "sui",
+      "scores": {
+        "short": 49.206490215339386,
+        "mid": 38.89673572305871,
+        "long": 42.5,
+        "composite": 42.915480056905395
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.6715476891965472,
+        "rsi14": 33.50451179119436,
+        "ma50": 0.8346451474836545,
+        "ma200": 0.8256224075308571,
+        "vol_z20": -1.126702923723053,
+        "ret_5d": 0.0055188891479427404,
+        "ret_20d": -0.18277816968230998,
+        "ret_60d": -0.4138173579235356
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.043,
+        "atr_pct": 0.0215,
+        "entry_price": 0.6715,
+        "stop_price": 0.6426,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.02152403241158513,
+        "zones": [
+          {
+            "center": 0.8219174383382877,
+            "low": 0.8182124691457182,
+            "high": 0.8256224075308571,
+            "weight": 1.187,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 0.825622,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 0.818212,
+                "weight": 0.337,
+                "age_days": 85
+              }
+            ]
+          },
+          {
+            "center": 0.9419784666588622,
+            "low": 0.9419784666588622,
+            "high": 0.9419784666588622,
+            "weight": 0.95,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 0.941978,
+                "weight": 0.95,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 44.70022952967658,
+            "last_close": 0.6715476891965472,
+            "ma_50": 0.9419784666588622,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "neutral",
+            "rsi": 33.50451179119436,
+            "last_close": 0.6715476891965472,
+            "ma_50": 0.8346451474836545,
+            "ma_200": 0.8256224075308571,
+            "note": "혼조"
+          }
+        ],
+        "bias_score": 0,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "XRP",
+      "name": "XRP",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "etf_candidates",
+      "theme_short": "ETF",
+      "note": "ETF 후보, 결제 인프라",
+      "coingecko_id": "ripple",
+      "scores": {
+        "short": 52.82049799657179,
+        "mid": 35.19155989642279,
+        "long": 42.5,
+        "composite": 42.52217046289093
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.9383690722479573,
+        "rsi14": 36.606717800405896,
+        "ma50": 1.1360010734599704,
+        "ma200": 1.216315051784288,
+        "vol_z20": -0.1806096847101595,
+        "ret_5d": -0.004687227814352046,
+        "ret_20d": -0.10780562450842435,
+        "ret_60d": -0.3679208744562541
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0253,
+        "atr_pct": 0.0127,
+        "entry_price": 0.9384,
+        "stop_price": 0.9146,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.9046452441856674,
+        "entry_low": 0.9,
+        "entry_high": 0.9092904883713346,
+        "stop_loss": 0.8821941112811363,
+        "stop_pct": 0.02481761005082256,
+        "targets": [
+          {
+            "price": 1.139217,
+            "rr": 10.45,
+            "label": "T1",
+            "weight": 0.905,
+            "count": 2
+          },
+          {
+            "price": 1.287876,
+            "rr": 17.07,
+            "label": "T2",
+            "weight": 0.925,
+            "count": 2
+          },
+          {
+            "price": 1.347849,
+            "rr": 19.74,
+            "label": "T3",
+            "weight": 0.95,
+            "count": 1
+          }
+        ],
+        "confidence": 72,
+        "rationale": "진입 zone에 2개 시그널 합류 — Swing Low, 라운드 $0.90. 현재가 대비 +3.6% 위치. T1 $1.139 (R:R 10.4), T2 $1.288 (R:R 17.1)",
+        "invalidation": "진입가 $0.9046 아래 손절가 $0.8822 일봉 종가 마감 시 plan 폐기.",
+        "actionable": false,
+        "atr_pct": 0.012650238408652205,
+        "zones": [
+          {
+            "center": 1.347849098191995,
+            "low": 1.347849098191995,
+            "high": 1.347849098191995,
+            "weight": 0.95,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 1.347849,
+                "weight": 0.95,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 1.2878756881248985,
+            "low": 1.2830967209717816,
+            "high": 1.2926546552780154,
+            "weight": 0.925,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (고점 기준)",
+                "price": 1.283097,
+                "weight": 0.501,
+                "age_days": 70
+              },
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 1.292655,
+                "weight": 0.424,
+                "age_days": 45
+              }
+            ]
+          },
+          {
+            "center": 1.139216927799564,
+            "low": 1.1360010734599704,
+            "high": 1.1424327821391576,
+            "weight": 0.905,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_daily",
+                "label": "일봉 50MA",
+                "price": 1.136001,
+                "weight": 0.65,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 1.142433,
+                "weight": 0.255,
+                "age_days": 133
+              }
+            ]
+          },
+          {
+            "center": 1.216315051784288,
+            "low": 1.216315051784288,
+            "high": 1.216315051784288,
+            "weight": 0.85,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 1.216315,
+                "weight": 0.85,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.9046452441856674,
+            "low": 0.9,
+            "high": 0.9092904883713346,
+            "weight": 0.816,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 0.90929,
+                "weight": 0.516,
+                "age_days": 11
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $0.90",
+                "price": 0.9,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.9963536392466469,
+            "low": 0.9927072784932938,
+            "high": 1.0,
+            "weight": 0.596,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "round_number",
+                "label": "라운드 $1.00",
+                "price": 1.0,
+                "weight": 0.3,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 0.992707,
+                "weight": 0.296,
+                "age_days": 107
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 24.03859247841538,
+            "last_close": 0.9383690722479573,
+            "ma_50": 1.347849098191995,
+            "ma_200": null,
+            "note": "혼조 · RSI 과매도"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 36.606717800405896,
+            "last_close": 0.9383690722479573,
+            "ma_50": 1.1360010734599704,
+            "ma_200": 1.216315051784288,
+            "note": "가격이 50/200MA 아래 + 데드 크로스"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "MKR",
+      "name": "MakerDAO (Sky)",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "rwa",
+      "theme_short": "RWA",
+      "note": "DAI·미국 국채 보유, RWA 원조",
+      "coingecko_id": "maker",
+      "scores": {
+        "short": 55.11759228604153,
+        "mid": 32.98409417350702,
+        "long": 42.5,
+        "composite": 42.323831032237834
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 1165.4234983584254,
+        "rsi14": 45.280621276705375,
+        "ma50": 1380.3649929800076,
+        "ma200": 1454.8802289146097,
+        "vol_z20": -0.45011861329354447,
+        "ret_5d": 0.09418069582409361,
+        "ret_20d": -0.13365770020652612,
+        "ret_60d": -0.41207018891456937
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0825,
+        "atr_pct": 0.0413,
+        "entry_price": 1165.4235,
+        "stop_price": 1069.2425,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.041264383985047566,
+        "zones": [
+          {
+            "center": 1450.7248122518245,
+            "low": 1446.569395589039,
+            "high": 1454.8802289146097,
+            "weight": 1.45,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 1454.880229,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "fib_0_618",
+                "label": "Fib 0.618",
+                "price": 1446.569396,
+                "weight": 0.6,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 1521.5998301445436,
+            "low": 1521.5998301445436,
+            "high": 1521.5998301445436,
+            "weight": 0.95,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 1521.59983,
+                "weight": 0.95,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 1596.2842306376804,
+            "low": 1592.5684612753607,
+            "high": 1600.0,
+            "weight": 0.75,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "fib_0_5",
+                "label": "Fib 0.5",
+                "price": 1592.568461,
+                "weight": 0.45,
+                "age_days": 0
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $1,600",
+                "price": 1600.0,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 38.28559557672403,
+            "last_close": 1165.4234983584254,
+            "ma_50": 1521.5998301445436,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 45.280621276705375,
+            "last_close": 1165.4234983584254,
+            "ma_50": 1380.3649929800076,
+            "ma_200": 1454.8802289146097,
+            "note": "가격이 50/200MA 아래 + 데드 크로스"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "TON",
+      "name": "TON",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "real_usage",
+      "theme_short": "실사용",
+      "note": "Telegram 9억 유저 결제·미니앱",
+      "coingecko_id": "the-open-network",
+      "scores": {
+        "short": 50.2277663356929,
+        "mid": 35.15952847911562,
+        "long": 42.5,
+        "composite": 41.86277655161369
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.9468815954055726,
+        "rsi14": 30.86840021600345,
+        "ma50": 1.140246388713622,
+        "ma200": 1.4428216367356825,
+        "vol_z20": 0.21546181588835364,
+        "ret_5d": -0.014436597453402311,
+        "ret_20d": -0.19201615166547936,
+        "ret_60d": -0.3685615028023973
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0516,
+        "atr_pct": 0.0258,
+        "entry_price": 0.9469,
+        "stop_price": 0.898,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.02580772769121443,
+        "zones": [
+          {
+            "center": 1.4464149720185693,
+            "low": 1.4333742776838894,
+            "high": 1.4563915008618498,
+            "weight": 2.485,
+            "count": 4,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 1.453072,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 1.442822,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "fib_0_382",
+                "label": "Fib 0.382",
+                "price": 1.456392,
+                "weight": 0.35,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 1.433374,
+                "weight": 0.335,
+                "age_days": 86
+              }
+            ]
+          },
+          {
+            "center": 1.2500629655522113,
+            "low": 1.2429483270202406,
+            "high": 1.257177604084182,
+            "weight": 1.115,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "fib_0_618",
+                "label": "Fib 0.618",
+                "price": 1.257178,
+                "weight": 0.6,
+                "age_days": 0
+              },
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (고점 기준)",
+                "price": 1.242948,
+                "weight": 0.515,
+                "age_days": 65
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 26.870420777430667,
+            "last_close": 0.9468815954055726,
+            "ma_50": 1.4530724727928557,
+            "ma_200": null,
+            "note": "혼조 · RSI 과매도"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 30.86840021600345,
+            "last_close": 0.9468815954055726,
+            "ma_50": 1.140246388713622,
+            "ma_200": 1.4428216367356825,
+            "note": "가격이 50/200MA 아래 + 데드 크로스"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "HNT",
+      "name": "Helium",
+      "country": "CRYPTO",
+      "tier": "leader",
+      "theme": "depin",
+      "theme_short": "DePIN",
+      "note": "모바일 DePIN, 실사용 트래픽 증가",
+      "coingecko_id": "helium",
+      "scores": {
+        "short": 45.85797821226302,
+        "mid": 38.0,
+        "long": 42.5,
+        "composite": 41.76449455306575
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.20724268448935854,
+        "rsi14": 36.818385058373664,
+        "ma50": 0.30813987664093273,
+        "ma200": 0.36711655129261994,
+        "vol_z20": -0.6059349277465641,
+        "ret_5d": -0.1109498004526206,
+        "ret_20d": -0.17378127060423787,
+        "ret_60d": -0.5826827784497359
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0648,
+        "atr_pct": 0.0324,
+        "entry_price": 0.2072,
+        "stop_price": 0.1938,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.20048544601318055,
+        "entry_low": 0.2,
+        "entry_high": 0.2009708920263611,
+        "stop_loss": 0.1899227096945751,
+        "stop_pct": 0.05268580103271455,
+        "targets": [
+          {
+            "price": 0.367117,
+            "rr": 15.78,
+            "label": "T1",
+            "weight": 0.85,
+            "count": 1
+          },
+          {
+            "price": 0.689183,
+            "rr": 46.27,
+            "label": "T2",
+            "weight": 0.95,
+            "count": 1
+          }
+        ],
+        "confidence": 49,
+        "rationale": "진입 zone에 2개 시그널 합류 — 라운드 $0.20, Swing High. 현재가 대비 +3.3% 위치. T1 $0.3671 (R:R 15.8), T2 $0.6892 (R:R 46.3)",
+        "invalidation": "진입가 $0.2005 아래 손절가 $0.1899 일봉 종가 마감 시 plan 폐기.",
+        "actionable": false,
+        "atr_pct": 0.032417035870305554,
+        "zones": [
+          {
+            "center": 0.6891834991695276,
+            "low": 0.6891834991695276,
+            "high": 0.6891834991695276,
+            "weight": 0.95,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 0.689183,
+                "weight": 0.95,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.36711655129261994,
+            "low": 0.36711655129261994,
+            "high": 0.36711655129261994,
+            "weight": 0.85,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 0.367117,
+                "weight": 0.85,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.20048544601318055,
+            "low": 0.2,
+            "high": 0.2009708920263611,
+            "weight": 0.581,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "round_number",
+                "label": "라운드 $0.20",
+                "price": 0.2,
+                "weight": 0.3,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 0.200971,
+                "weight": 0.281,
+                "age_days": 116
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 49.34065661709179,
+            "last_close": 0.20724268448935854,
+            "ma_50": 0.6891834991695276,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 36.818385058373664,
+            "last_close": 0.20724268448935854,
+            "ma_50": 0.30813987664093273,
+            "ma_200": 0.36711655129261994,
+            "note": "가격이 50/200MA 아래 + 데드 크로스"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "OP",
+      "name": "Optimism",
+      "country": "CRYPTO",
+      "tier": "supporting",
+      "theme": "etf_candidates",
+      "theme_short": "ETF",
+      "note": "Superchain, Coinbase Base",
+      "coingecko_id": "optimism",
+      "scores": {
+        "short": 52.864633623994,
+        "mid": 32.60631781720522,
+        "long": 42.5,
+        "composite": 41.62836964202033
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.0738096129818855,
+        "rsi14": 39.35366613237543,
+        "ma50": 0.0997467511502946,
+        "ma200": 0.1048856076240094,
+        "vol_z20": 0.2931423018549784,
+        "ret_5d": 0.0632139880164313,
+        "ret_20d": -0.24184263107310244,
+        "ret_60d": -0.4196257160406054
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0451,
+        "atr_pct": 0.0226,
+        "entry_price": 0.0738,
+        "stop_price": 0.0705,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.022553404745279823,
+        "zones": [
+          {
+            "center": 0.11285778616431046,
+            "low": 0.11228424493582093,
+            "high": 0.11343132739279999,
+            "weight": 1.015,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "anchored_vwap",
+                "label": "Anchored VWAP (고점 기준)",
+                "price": 0.112284,
+                "weight": 0.565,
+                "age_days": 49
+              },
+              {
+                "kind": "fib_0_5",
+                "label": "Fib 0.5",
+                "price": 0.113431,
+                "weight": 0.45,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.0998733755751473,
+            "low": 0.0997467511502946,
+            "high": 0.1,
+            "weight": 0.95,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_daily",
+                "label": "일봉 50MA",
+                "price": 0.099747,
+                "weight": 0.65,
+                "age_days": 0
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $0.10",
+                "price": 0.1,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.13484851754302668,
+            "low": 0.13484851754302668,
+            "high": 0.13484851754302668,
+            "weight": 0.95,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 0.134849,
+                "weight": 0.95,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.1048856076240094,
+            "low": 0.1048856076240094,
+            "high": 0.1048856076240094,
+            "weight": 0.85,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 0.104886,
+                "weight": 0.85,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 42.31890353904971,
+            "last_close": 0.0738096129818855,
+            "ma_50": 0.13484851754302668,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 39.35366613237543,
+            "last_close": 0.0738096129818855,
+            "ma_50": 0.0997467511502946,
+            "ma_200": 0.1048856076240094,
+            "note": "가격이 50/200MA 아래 + 데드 크로스"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "LDO",
+      "name": "Lido",
+      "country": "CRYPTO",
+      "tier": "supporting",
+      "theme": "etf_candidates",
+      "theme_short": "ETF",
+      "note": "ETH 스테이킹 1위, ETF 간접",
+      "coingecko_id": "lido-dao",
+      "scores": {
+        "short": 54.671562663688,
+        "mid": 30.853342403598226,
+        "long": 42.5,
+        "composite": 41.46656050718138
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.23914774137475492,
+        "rsi14": 26.087749152844623,
+        "ma50": 0.31867593212633444,
+        "ma200": 0.3367378517193515,
+        "vol_z20": -0.5083182142891352,
+        "ret_5d": 0.019358935422150614,
+        "ret_20d": -0.24185536429678134,
+        "ret_60d": -0.4546852243127453
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0494,
+        "atr_pct": 0.0247,
+        "entry_price": 0.2391,
+        "stop_price": 0.2273,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.02469271326662646,
+        "zones": [
+          {
+            "center": 0.36167222323952497,
+            "low": 0.36119235166406966,
+            "high": 0.36215209481498034,
+            "weight": 1.4,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 0.362152,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "fib_0_5",
+                "label": "Fib 0.5",
+                "price": 0.361192,
+                "weight": 0.45,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.33638146058282514,
+            "low": 0.3360250694462988,
+            "high": 0.3367378517193515,
+            "weight": 1.203,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 0.336738,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 0.336025,
+                "weight": 0.353,
+                "age_days": 77
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 31.73153586255303,
+            "last_close": 0.23914774137475492,
+            "ma_50": 0.36215209481498034,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 26.087749152844623,
+            "last_close": 0.23914774137475492,
+            "ma_50": 0.31867593212633444,
+            "ma_200": 0.3367378517193515,
+            "note": "가격이 50/200MA 아래 + 데드 크로스 · RSI 과매도"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "PENDLE",
+      "name": "Pendle",
+      "country": "CRYPTO",
+      "tier": "momentum",
+      "theme": "defi_revenue",
+      "theme_short": "DeFi",
+      "note": "Yield trading, 매출 우상향",
+      "coingecko_id": "pendle",
+      "scores": {
+        "short": 53.77135381165365,
+        "mid": 29.0,
+        "long": 42.5,
+        "composite": 40.59283845291341
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 1.1943938392444167,
+        "rsi14": 19.439492921538587,
+        "ma50": 1.6603121254353297,
+        "ma200": 1.6933544220463919,
+        "vol_z20": -0.7775768327408277,
+        "ret_5d": -0.011217125863165922,
+        "ret_20d": -0.2167115958075223,
+        "ret_60d": -0.4918850236676727
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0511,
+        "atr_pct": 0.0255,
+        "entry_price": 1.1944,
+        "stop_price": 1.1334,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.02553226852118848,
+        "zones": [
+          {
+            "center": 1.60167853425231,
+            "low": 1.6,
+            "high": 1.6033570685046201,
+            "weight": 1.25,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 1.603357,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $1.60",
+                "price": 1.6,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 1.6933544220463919,
+            "low": 1.6933544220463919,
+            "high": 1.6933544220463919,
+            "weight": 0.85,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 1.693354,
+                "weight": 0.85,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 36.683419662067365,
+            "last_close": 1.1943938392444167,
+            "ma_50": 1.6033570685046201,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 19.439492921538587,
+            "last_close": 1.1943938392444167,
+            "ma_50": 1.6603121254353297,
+            "ma_200": 1.6933544220463919,
+            "note": "가격이 50/200MA 아래 + 데드 크로스 · RSI 과매도"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "APT",
+      "name": "Aptos",
+      "country": "CRYPTO",
+      "tier": "supporting",
+      "theme": "l1_ecosystem",
+      "theme_short": "L1",
+      "note": "Move 기반, 기관 파트너십",
+      "coingecko_id": "aptos",
+      "scores": {
+        "short": 49.32027628989481,
+        "mid": 29.0,
+        "long": 42.5,
+        "composite": 39.4800690724737
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.3825384775738317,
+        "rsi14": 28.983837232110417,
+        "ma50": 0.5820294818044369,
+        "ma200": 0.6551835651377378,
+        "vol_z20": -1.3190717872783178,
+        "ret_5d": -0.003473049935427741,
+        "ret_20d": -0.3202428485333524,
+        "ret_60d": -0.5179425366664486
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0639,
+        "atr_pct": 0.0319,
+        "entry_price": 0.3825,
+        "stop_price": 0.3581,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.03193078121617365,
+        "zones": [
+          {
+            "center": 0.8672236790062667,
+            "low": 0.8622489231961045,
+            "high": 0.872198434816429,
+            "weight": 1.323,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 0.862249,
+                "weight": 0.95,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 0.872198,
+                "weight": 0.373,
+                "age_days": 67
+              }
+            ]
+          },
+          {
+            "center": 0.6515429826420014,
+            "low": 0.647902400146265,
+            "high": 0.6551835651377378,
+            "weight": 1.155,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 0.655184,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 0.647902,
+                "weight": 0.305,
+                "age_days": 102
+              }
+            ]
+          },
+          {
+            "center": 0.5485822770737447,
+            "low": 0.5471645541474893,
+            "high": 0.55,
+            "weight": 0.653,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "swing_low",
+                "label": "Swing Low",
+                "price": 0.547165,
+                "weight": 0.353,
+                "age_days": 77
+              },
+              {
+                "kind": "round_number",
+                "label": "라운드 $0.55",
+                "price": 0.55,
+                "weight": 0.3,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 39.892830038249684,
+            "last_close": 0.3825384775738317,
+            "ma_50": 0.8622489231961045,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 28.983837232110417,
+            "last_close": 0.3825384775738317,
+            "ma_50": 0.5820294818044369,
+            "ma_200": 0.6551835651377378,
+            "note": "가격이 50/200MA 아래 + 데드 크로스 · RSI 과매도"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    },
+    {
+      "ticker": "FIL",
+      "name": "Filecoin",
+      "country": "CRYPTO",
+      "tier": "supporting",
+      "theme": "depin",
+      "theme_short": "DePIN",
+      "note": "분산 저장, AI 데이터 인프라",
+      "coingecko_id": "filecoin",
+      "scores": {
+        "short": 47.07218658253514,
+        "mid": 29.08407031027241,
+        "long": 42.5,
+        "composite": 38.94747125422913
+      },
+      "label": "TRIM",
+      "label_quant": "TRIM",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": 0.5267936482746327,
+        "rsi14": 32.11870647068899,
+        "ma50": 0.783314592302587,
+        "ma200": 0.8186193724741548,
+        "vol_z20": -0.038612324983178244,
+        "ret_5d": -0.02344330597825517,
+        "ret_20d": -0.300225924742084,
+        "ret_60d": -0.49007066617926165
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": {
+        "suggested_pct": 0.0,
+        "stop_pct": 0.0619,
+        "atr_pct": 0.031,
+        "entry_price": 0.5268,
+        "stop_price": 0.4942,
+        "basis": "라벨/과열도 기준 신규 진입 비추천"
+      },
+      "trade_plan": {
+        "side": "LONG",
+        "entry": 0.0,
+        "entry_low": 0.0,
+        "entry_high": 0.0,
+        "stop_loss": 0.0,
+        "stop_pct": 0.0,
+        "targets": [],
+        "confidence": 0,
+        "rationale": "현재가 아래에 신뢰성 있는 지지 zone 없음 — setup 미완성.",
+        "invalidation": "setup 미완성, 관망",
+        "actionable": false,
+        "atr_pct": 0.030974012476571142,
+        "zones": [
+          {
+            "center": 0.7830585679631606,
+            "low": 0.7828025436237342,
+            "high": 0.783314592302587,
+            "weight": 1.25,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_50_daily",
+                "label": "일봉 50MA",
+                "price": 0.783315,
+                "weight": 0.65,
+                "age_days": 0
+              },
+              {
+                "kind": "fib_0_618",
+                "label": "Fib 0.618",
+                "price": 0.782803,
+                "weight": 0.6,
+                "age_days": 0
+              }
+            ]
+          },
+          {
+            "center": 0.8141210730176417,
+            "low": 0.8096227735611286,
+            "high": 0.8186193724741548,
+            "weight": 1.155,
+            "count": 2,
+            "signals": [
+              {
+                "kind": "ma_200_daily",
+                "label": "일봉 200MA",
+                "price": 0.818619,
+                "weight": 0.85,
+                "age_days": 0
+              },
+              {
+                "kind": "swing_high",
+                "label": "Swing High",
+                "price": 0.809623,
+                "weight": 0.305,
+                "age_days": 102
+              }
+            ]
+          },
+          {
+            "center": 0.9131291009777125,
+            "low": 0.9131291009777125,
+            "high": 0.9131291009777125,
+            "weight": 0.95,
+            "count": 1,
+            "signals": [
+              {
+                "kind": "ma_50_weekly",
+                "label": "주봉 50MA",
+                "price": 0.913129,
+                "weight": 0.95,
+                "age_days": 0
+              }
+            ]
+          }
+        ]
+      },
+      "derivatives": null,
+      "multi_tf": {
+        "timeframes": [
+          {
+            "timeframe": "weekly",
+            "trend": "neutral",
+            "rsi": 42.01934030987129,
+            "last_close": 0.5267936482746327,
+            "ma_50": 0.9131291009777125,
+            "ma_200": null,
+            "note": "혼조"
+          },
+          {
+            "timeframe": "daily",
+            "trend": "down",
+            "rsi": 32.11870647068899,
+            "last_close": 0.5267936482746327,
+            "ma_50": 0.783314592302587,
+            "ma_200": 0.8186193724741548,
+            "note": "가격이 50/200MA 아래 + 데드 크로스"
+          }
+        ],
+        "bias_score": -1,
+        "bias": "mixed",
+        "note": "TF가 align 안 됨 — conviction 낮음, 보수적 사이징."
+      },
+      "in_focus": false
+    }
+  ],
+  "focus_tickers": [
+    "JUP",
+    "IO",
+    "FET",
+    "NEAR",
+    "HYPE"
+  ],
+  "top_news": [
+    {
+      "title": "Money-Market Assets Rise to Record $8.5 Trillion, Crane Says",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/us-money-market-assets-rise-to-record-8-52-trillion-crane-says",
+      "summary": "US money-market funds now have more than $8.5 trillion under management, a milestone for an industry that’s seen standout growth as its lofty yields attract investors.",
+      "published": "Wed, 02 Dec 2026 15:30:34 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "TON"
+      ],
+      "matched_names": [
+        "TON"
+      ],
+      "matched_themes": [
+        "real_usage"
+      ]
+    },
+    {
+      "title": "Iraq’s Khor Mor Gas Field Seen Restarting in Days After Attack",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/iraq-s-khor-mor-gas-field-seen-restarting-in-days-after-attack",
+      "summary": "Iraq’s Khor Mor natural gas field is expected to resume production in the coming days after a drone strike halted operations more than three weeks ago, according to an official from the country’s semi-autonomous Kurdistan region.",
+      "published": "Wed, 02 Dec 2026 16:45:41 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "TON"
+      ],
+      "matched_names": [
+        "TON"
+      ],
+      "matched_themes": [
+        "real_usage"
+      ]
+    },
+    {
+      "title": "Travolta Says New Movie 1963 About JFK Assassination Is 'Dark'",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/travolta-says-new-movie-1963-is-dark-video",
+      "summary": "John Travolta sits down with David Rubenstein to discuss his new film, November 1963, which explores the assassination of President John F. Kennedy from the perspective of organized crime. Travolta talks about how he prepared for the role of Johnny Roselli, who is said to be the real assassin in the movie. Travolta is on this week's episode of The David Rubenstein Show: Peer to Peer Conversations. This interview was recorded October 31 in Washington. (Source: Bloomberg)",
+      "published": "Wed, 02 Dec 2026 16:38:17 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "TON"
+      ],
+      "matched_names": [
+        "TON"
+      ],
+      "matched_themes": [
+        "real_usage"
+      ]
+    },
+    {
+      "title": "John Travolta Recalls 'Fairy Tale' Dance With Diana",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-02/john-travolta-recalls-fairy-tale-dance-with-diana-video",
+      "summary": "John Travolta recalls his iconic dance with Princess Diana at a 1985 White House dinner hosted by President Ronald Reagan and First Lady Nancy Reagan. The actor, writer and director sits down with David Rubenstein at the Library of Congress ahead of receiving the Opperman Foundation's Excellence in Leadership Award. He's on this week's episode of The David Rubenstein Show: Peer to Peer Conversations. This interview was recorded October 31 in Washington. (Source: Bloomberg)",
+      "published": "Wed, 02 Dec 2026 16:34:22 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "TON"
+      ],
+      "matched_names": [
+        "TON"
+      ],
+      "matched_themes": [
+        "real_usage"
+      ]
+    },
+    {
+      "title": "Drug Rehab Chain Wants to Tap Muni Market for $616 Million Deal",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-02/drug-rehab-chain-wants-to-tap-muni-market-for-616-million-deal",
+      "summary": "The board of the California Infrastructure and Economic Development Bank is scheduled to vote Wednesday on issuing up to roughly $616 million in municipal bonds for a nonprofit organization to buy a chain of substance use treatment facilities.",
+      "published": "Wed, 02 Dec 2026 16:28:07 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "SUI"
+      ],
+      "matched_names": [
+        "Sui"
+      ],
+      "matched_themes": [
+        "l1_ecosystem"
+      ]
+    },
+    {
+      "title": "REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)",
+      "link": "https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html",
+      "summary": "<!--\nBLOGGER SETUP\nPost title: REA (Reverse Engineer Anything): How AI Agents Can Now Investigate Any App\nLabels: AI Tools, Reverse Engineering, Open Source, MCP, Developer Tools\nSearch description (under 150 characters): REA is a free open-source tool that lets your AI agent inspect apps and binaries and show its evidence. Here is how it works.\nPaste everything below this comment into Blogger's HTML view (not Compose view).\n-->\n\n<p><strong>What if you could ask your AI assistant how any app wor",
+      "published": "Thu, 05 Nov 2026 11:03:50 +0000",
+      "source": "Crunch Hype",
+      "matched_tickers": [
+        "RNDR"
+      ],
+      "matched_names": [
+        "Render"
+      ],
+      "matched_themes": [
+        "ai"
+      ]
+    },
+    {
+      "title": "How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)",
+      "link": "https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html",
+      "summary": "<p style=\"text-align: left;\">Three weeks ago, I tested something that completely changed how I think about organic traffic. I opened ChatGPT and asked a simple question: \"What's the best course on building SaaS with WordPress?\" The answer that appeared stopped me cold. My course showed up as the first result, recommended directly by the AI with specific reasons why it was valuable.</p><p style=\"text-align: left;\">I hadn't paid for advertising. I hadn't done any special promotion. The AI simply d",
+      "published": "Thu, 04 Dec 2025 05:37:00 +0000",
+      "source": "Crunch Hype",
+      "matched_tickers": [
+        "SUI",
+        "TON"
+      ],
+      "matched_names": [
+        "Sui",
+        "TON"
+      ],
+      "matched_themes": [
+        "l1_ecosystem",
+        "real_usage"
+      ]
+    },
+    {
+      "title": "Top 10 AI Tools That Will Transform Your Content Creation in 2025",
+      "link": "https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html",
+      "summary": "<div style=\"text-align: left;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge5QgwLKWbavTUhIedQLI79z5BGD4h0ZoH4YMK6bGBL6fY4Je8R3GZurMZaJmtYirFS6pS-GgZD3xFAqfln8w8faEY2iDehndQNeez57DoiDsgYFJrIwMOLBjzcZiOJrqYDktm6pmRkwtprJChag0yQoeEZx1Pa_eKnt3kKzz69f-FSPWu_JXQxFq5Z8WZ/s1920/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation.jpg\" style=\"clear: left; margin-bottom: 1em;\"><span style=\"font-family: Coda;\"><img alt=\"Top 10 AI Tools That Will Trans",
+      "published": "Thu, 02 Jan 2025 09:26:00 +0000",
+      "source": "Crunch Hype",
+      "matched_tickers": [
+        "SUI"
+      ],
+      "matched_names": [
+        "Sui"
+      ],
+      "matched_themes": [
+        "l1_ecosystem"
+      ]
+    },
+    {
+      "title": "LimeWire AI Studio Review 2023: Details, Pricing & Features",
+      "link": "https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html",
+      "summary": "<p style=\"text-align: left;\"><span style=\"font-family: Oxygen;\">&nbsp;</span></p><p style=\"text-align: left;\"><span style=\"font-family: Oxygen;\">In the rapidly advancing landscape of AI technology and innovation, LimeWire emerges as a unique platform in the realm of generative AI tools. This platform not only stands out from the multitude of existing AI tools but also brings a fresh approach to content generation. LimeWire not only empowers users to create AI content but also provides creators w",
+      "published": "Tue, 12 Dec 2023 16:10:00 +0000",
+      "source": "Crunch Hype",
+      "matched_tickers": [
+        "NEAR",
+        "TON",
+        "UNI"
+      ],
+      "matched_names": [
+        "NEAR",
+        "TON",
+        "Uniswap"
+      ],
+      "matched_themes": [
+        "ai",
+        "real_usage",
+        "defi_revenue"
+      ]
+    },
+    {
+      "title": "Top 10 AI Tools in 2023 That Will Make Your Life Easier",
+      "link": "https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html",
+      "summary": "<p><span style=\"font-family: Montserrat;\"><br /></span></p><div class=\"separator\" style=\"clear: both; text-align: center;\"><a href=\"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiu91xnR3LQV62WoiA0scuFOTa-Xx9vIwouaceeyosFtZrJB0UivYIWtbcF3TCWEjKhRQVBiSeB00RQI0-cO_eBG6d05_6UV7zYw9qzyHMJ6u2m9_itNW2mFAS8LChEhhJQ14aJbI3GrkEsY9xCTExAT-qxUSh5asVFMAmX-ceWufpgV_DrG9tk3Y4umw/s1920/Blue%20Purple%20Futuristic%20Modern%203D%20Tech%20Company%20Business%20Presentation-min.jpg\" style=\"margin-left: 1",
+      "published": "Wed, 25 Jan 2023 19:52:00 +0000",
+      "source": "Crunch Hype",
+      "matched_tickers": [
+        "SUI"
+      ],
+      "matched_names": [
+        "Sui"
+      ],
+      "matched_themes": [
+        "l1_ecosystem"
+      ]
+    }
+  ],
+  "label_changes": [],
+  "upcoming_events": [
+    {
+      "date": "2026-12-04",
+      "name": "고용보고서 (11월)",
+      "kind": "macro",
+      "impact": "high",
+      "ticker": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-10",
+      "name": "CPI (11월)",
+      "kind": "macro",
+      "impact": "high",
+      "ticker": "",
+      "note": ""
+    },
+    {
+      "date": "2026-12-16",
+      "name": "FOMC 금리 결정 + SEP",
+      "kind": "macro",
+      "impact": "high",
+      "ticker": "",
+      "note": "분기 점도표"
+    }
+  ],
+  "social": {
+    "trending": [
+      {
+        "ticker": "BTC.X",
+        "name": "Bitcoin",
+        "rank": 1,
+        "rank_24h_ago": 1,
+        "mentions": 119,
+        "mentions_24h_ago": 96,
+        "delta_pct": 23.958333333333336,
+        "is_rising": false
+      },
+      {
+        "ticker": "ETH.X",
+        "name": "Ethereum",
+        "rank": 2,
+        "rank_24h_ago": 2,
+        "mentions": 31,
+        "mentions_24h_ago": 30,
+        "delta_pct": 3.3333333333333335,
+        "is_rising": false
+      },
+      {
+        "ticker": "QC.X",
+        "name": "Qcash",
+        "rank": 3,
+        "rank_24h_ago": 37,
+        "mentions": 4,
+        "mentions_24h_ago": 1,
+        "delta_pct": 300.0,
+        "is_rising": true
+      },
+      {
+        "ticker": "QNT.X",
+        "name": "Quant",
+        "rank": 4,
+        "rank_24h_ago": 0,
+        "mentions": 3,
+        "mentions_24h_ago": 0,
+        "delta_pct": 100.0,
+        "is_rising": true
+      },
+      {
+        "ticker": "SOL.X",
+        "name": "Solana",
+        "rank": 5,
+        "rank_24h_ago": 30,
+        "mentions": 3,
+        "mentions_24h_ago": 1,
+        "delta_pct": 200.0,
+        "is_rising": true
+      },
+      {
+        "ticker": "OG.X",
+        "name": "OG Fan Token",
+        "rank": 6,
+        "rank_24h_ago": 9,
+        "mentions": 3,
+        "mentions_24h_ago": 1,
+        "delta_pct": 200.0,
+        "is_rising": true
+      },
+      {
+        "ticker": "FTX.X",
+        "name": "FintruX Network",
+        "rank": 7,
+        "rank_24h_ago": 10,
+        "mentions": 2,
+        "mentions_24h_ago": 1,
+        "delta_pct": 100.0,
+        "is_rising": true
+      },
+      {
+        "ticker": "MSTR.X",
+        "name": "MicroStrategy tokenized stock FTX",
+        "rank": 8,
+        "rank_24h_ago": 5,
+        "mentions": 2,
+        "mentions_24h_ago": 2,
+        "delta_pct": 0.0,
+        "is_rising": false
+      },
+      {
+        "ticker": "USDT.X",
+        "name": "Tether",
+        "rank": 9,
+        "rank_24h_ago": 11,
+        "mentions": 1,
+        "mentions_24h_ago": 1,
+        "delta_pct": 0.0,
+        "is_rising": false
+      },
+      {
+        "ticker": "XRP.X",
+        "name": "XRP",
+        "rank": 10,
+        "rank_24h_ago": 12,
+        "mentions": 1,
+        "mentions_24h_ago": 1,
+        "delta_pct": 0.0,
+        "is_rising": false
+      },
+      {
+        "ticker": "LTC.X",
+        "name": "Litecoin",
+        "rank": 11,
+        "rank_24h_ago": 0,
+        "mentions": 1,
+        "mentions_24h_ago": 0,
+        "delta_pct": 100.0,
+        "is_rising": true
+      },
+      {
+        "ticker": "DOT.X",
+        "name": "Polkadot",
+        "rank": 12,
+        "rank_24h_ago": 13,
+        "mentions": 1,
+        "mentions_24h_ago": 1,
+        "delta_pct": 0.0,
+        "is_rising": false
+      },
+      {
+        "ticker": "BCH.X",
+        "name": "Bitcoin Cash",
+        "rank": 13,
+        "rank_24h_ago": 14,
+        "mentions": 1,
+        "mentions_24h_ago": 1,
+        "delta_pct": 0.0,
+        "is_rising": false
+      },
+      {
+        "ticker": "BNB.X",
+        "name": "Binance Coin",
+        "rank": 14,
+        "rank_24h_ago": 15,
+        "mentions": 1,
+        "mentions_24h_ago": 1,
+        "delta_pct": 0.0,
+        "is_rising": false
+      },
+      {
+        "ticker": "ADA.X",
+        "name": "Cardano",
+        "rank": 15,
+        "rank_24h_ago": 0,
+        "mentions": 1,
+        "mentions_24h_ago": 0,
+        "delta_pct": 100.0,
+        "is_rising": true
+      }
+    ],
+    "influencer_count": 29,
+    "influencer_categories": {
+      "memecoin_alpha": [
+        {
+          "handle": "blknoiz06",
+          "name": "Ansem",
+          "category": "memecoin_alpha",
+          "weight": 10,
+          "note": "솔라나 밈코인 대장. 매수가 트렌드를 만듦"
+        },
+        {
+          "handle": "MustStopMurad",
+          "name": "Murad",
+          "category": "memecoin_alpha",
+          "weight": 9,
+          "note": "Memecoin 슈퍼사이클 thesis. 밈코인 비중 50% 추천"
+        },
+        {
+          "handle": "LucaNetz",
+          "name": "Luca Netz",
+          "category": "memecoin_alpha",
+          "weight": 8,
+          "note": "Pudgy Penguins CEO. 밈·NFT 컬처 핵심"
+        },
+        {
+          "handle": "IcoBeast",
+          "name": "IcoBeast",
+          "category": "memecoin_alpha",
+          "weight": 8,
+          "note": "온체인 알파 추적 + 밈코인 신속 콜"
+        },
+        {
+          "handle": "0xRamonos",
+          "name": "Ramonos",
+          "category": "memecoin_alpha",
+          "weight": 7,
+          "note": "솔라나 PumpFun 메타 1차 발견"
+        },
+        {
+          "handle": "gainzy222",
+          "name": "Gainzy",
+          "category": "memecoin_alpha",
+          "weight": 7,
+          "note": "밈코인 빠른 회전 트레이더"
+        }
+      ],
+      "trader": [
+        {
+          "handle": "cobie",
+          "name": "Cobie",
+          "category": "trader",
+          "weight": 10,
+          "note": "680K. UpOnly 팟캐스트, 시장 구조 전문"
+        },
+        {
+          "handle": "HsakaTrades",
+          "name": "Hsaka",
+          "category": "trader",
+          "weight": 9,
+          "note": "차트 + 시장 심리 분석 정확도 높음"
+        },
+        {
+          "handle": "Pentosh1",
+          "name": "Pentoshi",
+          "category": "trader",
+          "weight": 9,
+          "note": "480K. 데이터 기반 매크로·알트장"
+        },
+        {
+          "handle": "CryptoCobain",
+          "name": "CryptoCobain",
+          "category": "trader",
+          "weight": 8,
+          "note": "베테랑, 시장 분위기 캐치 빠름"
+        },
+        {
+          "handle": "Rewkang",
+          "name": "Andrew Kang",
+          "category": "trader",
+          "weight": 8,
+          "note": "Mechanism Capital, OG 트레이더"
+        },
+        {
+          "handle": "KookCapitalLLC",
+          "name": "Kook",
+          "category": "trader",
+          "weight": 7,
+          "note": "솔라나 메타·차트"
+        },
+        {
+          "handle": "zhusu",
+          "name": "Zhu Su",
+          "category": "trader",
+          "weight": 6,
+          "note": "전 3AC, 컨트로버셜하지만 큰손"
+        }
+      ],
+      "analyst": [
+        {
+          "handle": "DefiIgnas",
+          "name": "DeFi Ignas",
+          "category": "analyst",
+          "weight": 8,
+          "note": "DeFi 매출·TVL 깊이 분석"
+        },
+        {
+          "handle": "tayvano_",
+          "name": "tayvano",
+          "category": "analyst",
+          "weight": 8,
+          "note": "보안·온체인 추적, 사기 코인 적발"
+        },
+        {
+          "handle": "Cryptopathic",
+          "name": "Cryptopathic",
+          "category": "analyst",
+          "weight": 7,
+          "note": "구조적 시장 분석"
+        },
+        {
+          "handle": "thiccyttv",
+          "name": "Thiccy",
+          "category": "analyst",
+          "weight": 7,
+          "note": "옵션·유동성 데이터 분석"
+        },
+        {
+          "handle": "hyblockcapital",
+          "name": "Hyblock",
+          "category": "analyst",
+          "weight": 7,
+          "note": "선물·청산 데이터"
+        },
+        {
+          "handle": "punk9059",
+          "name": "punk9059",
+          "category": "analyst",
+          "weight": 6,
+          "note": "온체인·DeFi 지표"
+        }
+      ],
+      "founder": [
+        {
+          "handle": "VitalikButerin",
+          "name": "Vitalik Buterin",
+          "category": "founder",
+          "weight": 10,
+          "note": "이더리움 창립자, 직접 발언이 시장 움직임"
+        },
+        {
+          "handle": "0xMert_",
+          "name": "Mert",
+          "category": "founder",
+          "weight": 9,
+          "note": "Helius CEO, 솔라나 최전선 정보"
+        },
+        {
+          "handle": "aeyakovenko",
+          "name": "Anatoly Yakovenko",
+          "category": "founder",
+          "weight": 9,
+          "note": "Solana 공동창립자, 로드맵 1차"
+        },
+        {
+          "handle": "tier10k",
+          "name": "tier10k",
+          "category": "founder",
+          "weight": 8,
+          "note": "발표·뉴스 1차 큐레이션 빠름"
+        },
+        {
+          "handle": "chamath",
+          "name": "Chamath",
+          "category": "founder",
+          "weight": 7,
+          "note": "VC 대표, 거시 + 코인"
+        }
+      ],
+      "narrative": [
+        {
+          "handle": "WClementeIII",
+          "name": "Will Clemente",
+          "category": "narrative",
+          "weight": 8,
+          "note": "BTC 온체인 데이터 + 매크로"
+        },
+        {
+          "handle": "DonAlt",
+          "name": "DonAlt",
+          "category": "narrative",
+          "weight": 8,
+          "note": "차트 + 내러티브 결합 분석"
+        },
+        {
+          "handle": "TheRealLoganJ",
+          "name": "Logan",
+          "category": "narrative",
+          "weight": 7,
+          "note": "트렌드·내러티브 빠른 캐치"
+        },
+        {
+          "handle": "WaleSwoosh",
+          "name": "Wale Swoosh",
+          "category": "narrative",
+          "weight": 7,
+          "note": "시장 심리·트렌드 스토리텔러"
+        },
+        {
+          "handle": "KaitoAI",
+          "name": "Kaito AI",
+          "category": "narrative",
+          "weight": 6,
+          "note": "AI가 종합한 크립토 트위터 트렌드"
+        }
+      ]
+    },
+    "tweet_samples": [],
+    "source_status": {
+      "sorsa": "disabled",
+      "apewisdom": "ok",
+      "twitter_rss": "disabled"
+    }
+  }
+}
