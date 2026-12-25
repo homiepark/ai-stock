@@ -1,7 +1,7 @@
 {
   "asset_class": "stock",
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24 01:38 UTC",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25 01:30 UTC",
   "version": "0.1.0",
   "universe_size": 69,
   "us_count": 49,
@@ -10,22 +10,22 @@
     "DGS10": {
       "name": "US 10Y Treasury Yield",
       "value": 0.5027999877929688,
-      "change": 0.003392480741669695
+      "change": 0.0
     },
     "DTWEXBGS": {
       "name": "US Dollar Index",
-      "value": 106.3219985961914,
-      "change": 0.001997907686555628
+      "value": 106.06400299072266,
+      "change": -0.002876748594135085
     },
     "VIXCLS": {
       "name": "VIX",
-      "value": 15.680000305175781,
-      "change": -0.09625360458651926
+      "value": 14.819999694824219,
+      "change": -0.05484697663352
     },
     "NASDAQCOM": {
       "name": "NASDAQ Composite",
-      "value": 25028.962890625,
-      "change": 0.011435490391353016
+      "value": 25187.150390625,
+      "change": 0.006320256502857471
     },
     "KOSPI": {
       "name": "KOSPI",
@@ -34,8 +34,8 @@
     },
     "USDKRW": {
       "name": "USD/KRW",
-      "value": 1335.6500244140625,
-      "change": -0.0005088052075345191
+      "value": 1333.050048828125,
+      "change": -0.0023947249181478017
     }
   },
   "theme_rankings": [
@@ -162,6 +162,53 @@
   ],
   "verdicts": [
     {
+      "ticker": "TLN",
+      "name": "Talen Energy",
+      "country": "US",
+      "tier": "supporting",
+      "theme": "power_grid",
+      "theme_short": "전력·그리드",
+      "note": "원자력·AMZN 데이터센터 PPA",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 62.0,
+        "long": 72.0,
+        "composite": 63.625
+      },
+      "label": "ACCUMULATE",
+      "label_quant": "ACCUMULATE",
+      "narrative": {
+        "summary": "Talen Energy: 정량 종합 64점, 라벨 ACCUMULATE. 단기 52 / 중기 62 / 장기 72. (LLM 미연결 — 정량 요약만 표기)",
+        "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
+        "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
+        "next_trigger": "다음 어닝 발표"
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.291323176651208,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": true
+    },
+    {
       "ticker": "TSM",
       "name": "TSMC",
       "country": "US",
@@ -173,13 +220,13 @@
       "scores": {
         "short": 52.5,
         "mid": 62.0,
-        "long": 80.5,
-        "composite": 67.025
+        "long": 72.0,
+        "composite": 63.625
       },
       "label": "ACCUMULATE",
       "label_quant": "ACCUMULATE",
       "narrative": {
-        "summary": "TSMC: 정량 종합 67점, 라벨 ACCUMULATE. 단기 52 / 중기 62 / 장기 80. (LLM 미연결 — 정량 요약만 표기)",
+        "summary": "TSMC: 정량 종합 64점, 라벨 ACCUMULATE. 단기 52 / 중기 62 / 장기 72. (LLM 미연결 — 정량 요약만 표기)",
         "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
         "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
         "next_trigger": "다음 어닝 발표"
@@ -189,7 +236,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.3354930488020207,
+        "vol_z20": -2.092637695152355,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -209,71 +256,24 @@
       "in_focus": true
     },
     {
-      "ticker": "SMCI",
-      "name": "Super Micro",
-      "country": "US",
-      "tier": "momentum",
-      "theme": "hyperscalers",
-      "theme_short": "하이퍼스케일러·AI",
-      "note": "AI 서버 OEM, NVDA 출하 직접 지표",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 62.0,
-        "long": 80.5,
-        "composite": 67.025
-      },
-      "label": "ACCUMULATE",
-      "label_quant": "ACCUMULATE",
-      "narrative": {
-        "summary": "Super Micro: 정량 종합 67점, 라벨 ACCUMULATE. 단기 52 / 중기 62 / 장기 80. (LLM 미연결 — 정량 요약만 표기)",
-        "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
-        "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
-        "next_trigger": "다음 어닝 발표"
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.1108721895129243,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": true
-    },
-    {
-      "ticker": "VRT",
-      "name": "Vertiv",
+      "ticker": "ASML",
+      "name": "ASML",
       "country": "US",
       "tier": "leader",
-      "theme": "power_grid",
-      "theme_short": "전력·그리드",
-      "note": "데이터센터 전력·냉각 인프라",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "EUV 독점",
       "coingecko_id": "",
       "scores": {
         "short": 52.5,
         "mid": 62.0,
-        "long": 75.5,
-        "composite": 65.025
+        "long": 72.0,
+        "composite": 63.625
       },
       "label": "ACCUMULATE",
       "label_quant": "ACCUMULATE",
       "narrative": {
-        "summary": "Vertiv: 정량 종합 65점, 라벨 ACCUMULATE. 단기 52 / 중기 62 / 장기 76. (LLM 미연결 — 정량 요약만 표기)",
+        "summary": "ASML: 정량 종합 64점, 라벨 ACCUMULATE. 단기 52 / 중기 62 / 장기 72. (LLM 미연결 — 정량 요약만 표기)",
         "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
         "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
         "next_trigger": "다음 어닝 발표"
@@ -283,54 +283,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.362092265447825,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": true
-    },
-    {
-      "ticker": "TLN",
-      "name": "Talen Energy",
-      "country": "US",
-      "tier": "supporting",
-      "theme": "power_grid",
-      "theme_short": "전력·그리드",
-      "note": "원자력·AMZN 데이터센터 PPA",
-      "coingecko_id": "",
-      "scores": {
-        "short": 54.75,
-        "mid": 62.0,
-        "long": 74.0,
-        "composite": 64.98750000000001
-      },
-      "label": "ACCUMULATE",
-      "label_quant": "ACCUMULATE",
-      "narrative": {
-        "summary": "Talen Energy: 정량 종합 65점, 라벨 ACCUMULATE. 단기 55 / 중기 62 / 장기 74. (LLM 미연결 — 정량 요약만 표기)",
-        "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
-        "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
-        "next_trigger": "다음 어닝 발표"
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.09476106170119278,
+        "vol_z20": -1.9769767940273582,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -361,8 +314,8 @@
       "scores": {
         "short": 52.5,
         "mid": 62.0,
-        "long": 72.5,
-        "composite": 63.825
+        "long": 72.0,
+        "composite": 63.625
       },
       "label": "ACCUMULATE",
       "label_quant": "ACCUMULATE",
@@ -377,7 +330,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.3860602524679704,
+        "vol_z20": -1.8373502658302787,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -397,19 +350,66 @@
       "in_focus": true
     },
     {
-      "ticker": "CEG",
-      "name": "Constellation Energy",
+      "ticker": "NBIS",
+      "name": "Nebius",
       "country": "US",
-      "tier": "leader",
-      "theme": "power_grid",
-      "theme_short": "전력·그리드",
-      "note": "원자력·MSFT PPA 수혜",
+      "tier": "momentum",
+      "theme": "hyperscalers",
+      "theme_short": "하이퍼스케일러·AI",
+      "note": "유럽 AI 클라우드",
       "coingecko_id": "",
       "scores": {
-        "short": 54.75,
-        "mid": 57.5,
-        "long": 74.10730593607306,
-        "composite": 63.455422374429226
+        "short": 52.5,
+        "mid": 62.0,
+        "long": 72.0,
+        "composite": 63.625
+      },
+      "label": "ACCUMULATE",
+      "label_quant": "ACCUMULATE",
+      "narrative": {
+        "summary": "Nebius: 정량 종합 64점, 라벨 ACCUMULATE. 단기 52 / 중기 62 / 장기 72. (LLM 미연결 — 정량 요약만 표기)",
+        "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
+        "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
+        "next_trigger": "다음 어닝 발표"
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -2.2938630941212788,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": true
+    },
+    {
+      "ticker": "SMCI",
+      "name": "Super Micro",
+      "country": "US",
+      "tier": "momentum",
+      "theme": "hyperscalers",
+      "theme_short": "하이퍼스케일러·AI",
+      "note": "AI 서버 OEM, NVDA 출하 직접 지표",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 62.0,
+        "long": 72.0,
+        "composite": 63.625
       },
       "label": "ACCUMULATE",
       "label_quant": "ACCUMULATE",
@@ -424,7 +424,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.9486809742275002,
+        "vol_z20": -1.8730396188021536,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -453,57 +453,10 @@
       "note": "정부+엔터프라이즈 AI OS, AIP",
       "coingecko_id": "",
       "scores": {
-        "short": 54.75,
-        "mid": 62.0,
-        "long": 67.25,
-        "composite": 62.28750000000001
-      },
-      "label": "ACCUMULATE",
-      "label_quant": "ACCUMULATE",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.321580337611618,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius",
-      "country": "US",
-      "tier": "momentum",
-      "theme": "hyperscalers",
-      "theme_short": "하이퍼스케일러·AI",
-      "note": "유럽 AI 클라우드",
-      "coingecko_id": "",
-      "scores": {
         "short": 52.5,
         "mid": 62.0,
-        "long": 68.0,
-        "composite": 62.025000000000006
+        "long": 72.0,
+        "composite": 63.625
       },
       "label": "ACCUMULATE",
       "label_quant": "ACCUMULATE",
@@ -518,7 +471,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.7513061496197466,
+        "vol_z20": -1.5849053828468715,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -538,66 +491,19 @@
       "in_focus": false
     },
     {
-      "ticker": "APP",
-      "name": "AppLovin",
-      "country": "US",
-      "tier": "momentum",
-      "theme": "vertical_ai",
-      "theme_short": "버티컬",
-      "note": "AI 광고 ROI의 정점",
-      "coingecko_id": "",
-      "scores": {
-        "short": 54.75,
-        "mid": 62.0,
-        "long": 66.5,
-        "composite": 61.987500000000004
-      },
-      "label": "ACCUMULATE",
-      "label_quant": "ACCUMULATE",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.6923735685671273,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "GEV",
-      "name": "GE Vernova",
+      "ticker": "VRT",
+      "name": "Vertiv",
       "country": "US",
       "tier": "leader",
       "theme": "power_grid",
       "theme_short": "전력·그리드",
-      "note": "전력기기·가스터빈 글로벌 리더",
+      "note": "데이터센터 전력·냉각 인프라",
       "coingecko_id": "",
       "scores": {
         "short": 52.5,
-        "mid": 57.5,
-        "long": 71.5439362022269,
-        "composite": 61.86757448089077
+        "mid": 62.0,
+        "long": 69.0,
+        "composite": 62.425000000000004
       },
       "label": "ACCUMULATE",
       "label_quant": "ACCUMULATE",
@@ -612,7 +518,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.903131086393311,
+        "vol_z20": -2.3801932353486945,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -643,8 +549,8 @@
       "scores": {
         "short": 52.5,
         "mid": 62.0,
-        "long": 67.25,
-        "composite": 61.72500000000001
+        "long": 69.0,
+        "composite": 62.425000000000004
       },
       "label": "ACCUMULATE",
       "label_quant": "ACCUMULATE",
@@ -659,54 +565,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.188128649428387,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "CRWV",
-      "name": "CoreWeave",
-      "country": "US",
-      "tier": "momentum",
-      "theme": "hyperscalers",
-      "theme_short": "하이퍼스케일러·AI",
-      "note": "AI 전용 GPU 클라우드 IPO 종목",
-      "coingecko_id": "",
-      "scores": {
-        "short": 54.75,
-        "mid": 62.0,
-        "long": 65.0,
-        "composite": 61.3875
-      },
-      "label": "ACCUMULATE",
-      "label_quant": "ACCUMULATE",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.7176825641215404,
+        "vol_z20": -1.492654606961017,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -737,8 +596,8 @@
       "scores": {
         "short": 52.5,
         "mid": 62.0,
-        "long": 66.25,
-        "composite": 61.325
+        "long": 66.0,
+        "composite": 61.22500000000001
       },
       "label": "ACCUMULATE",
       "label_quant": "ACCUMULATE",
@@ -753,7 +612,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.1796437916955431,
+        "vol_z20": -2.5017406031288107,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -773,19 +632,19 @@
       "in_focus": false
     },
     {
-      "ticker": "MU",
-      "name": "Micron",
+      "ticker": "CRWV",
+      "name": "CoreWeave",
       "country": "US",
-      "tier": "supporting",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "HBM3E·HBM4 진입",
+      "tier": "momentum",
+      "theme": "hyperscalers",
+      "theme_short": "하이퍼스케일러·AI",
+      "note": "AI 전용 GPU 클라우드 IPO 종목",
       "coingecko_id": "",
       "scores": {
         "short": 52.5,
         "mid": 62.0,
-        "long": 65.5,
-        "composite": 61.025000000000006
+        "long": 66.0,
+        "composite": 61.22500000000001
       },
       "label": "ACCUMULATE",
       "label_quant": "ACCUMULATE",
@@ -800,7 +659,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.43561741580851,
+        "vol_z20": -1.5861167424801672,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -820,69 +679,69 @@
       "in_focus": false
     },
     {
-      "ticker": "ASML",
-      "name": "ASML",
+      "ticker": "APP",
+      "name": "AppLovin",
+      "country": "US",
+      "tier": "momentum",
+      "theme": "vertical_ai",
+      "theme_short": "버티컬",
+      "note": "AI 광고 ROI의 정점",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 62.0,
+        "long": 66.0,
+        "composite": 61.22500000000001
+      },
+      "label": "ACCUMULATE",
+      "label_quant": "ACCUMULATE",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.2774650149441498,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "CEG",
+      "name": "Constellation Energy",
       "country": "US",
       "tier": "leader",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "EUV 독점",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 62.0,
-        "long": 64.25,
-        "composite": 60.525000000000006
-      },
-      "label": "ACCUMULATE",
-      "label_quant": "ACCUMULATE",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.4426708965114705,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "VST",
-      "name": "Vistra",
-      "country": "US",
-      "tier": "supporting",
       "theme": "power_grid",
       "theme_short": "전력·그리드",
-      "note": "원자력·가스 발전",
+      "note": "원자력·MSFT PPA 수혜",
       "coingecko_id": "",
       "scores": {
         "short": 52.5,
         "mid": 57.5,
-        "long": 66.55416415208208,
-        "composite": 59.87166566083283
+        "long": 67.60730593607306,
+        "composite": 60.292922374429224
       },
-      "label": "HOLD",
-      "label_quant": "HOLD",
+      "label": "ACCUMULATE",
+      "label_quant": "ACCUMULATE",
       "narrative": {
         "summary": "",
         "entry_guide": "",
@@ -894,289 +753,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.00161681369431,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "country": "US",
-      "tier": "leader",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "AI 가속기 압도적 점유",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 62.0,
-        "long": 62.5,
-        "composite": 59.825
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.2510339555680925,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "AMAT",
-      "name": "Applied Materials",
-      "country": "US",
-      "tier": "supporting",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "반도체 장비",
-      "coingecko_id": "",
-      "scores": {
-        "short": 54.75,
-        "mid": 62.0,
-        "long": 60.25,
-        "composite": 59.487500000000004
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.8593042278170213,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "AVGO",
-      "name": "Broadcom",
-      "country": "US",
-      "tier": "leader",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "ASIC·네트워킹·VMware",
-      "coingecko_id": "",
-      "scores": {
-        "short": 54.75,
-        "mid": 62.0,
-        "long": 59.5,
-        "composite": 59.1875
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.871422448716299,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "GOOGL",
-      "name": "Alphabet",
-      "country": "US",
-      "tier": "leader",
-      "theme": "hyperscalers",
-      "theme_short": "하이퍼스케일러·AI",
-      "note": "Gemini·TPU 수직통합",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 53.0,
-        "long": 64.89579465733883,
-        "composite": 57.63331786293553
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.4226065846218696,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA",
-      "country": "US",
-      "tier": "supporting",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "검사·계측",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 57.5,
-        "long": 60.90800686420147,
-        "composite": 57.61320274568059
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.5000962181270727,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "country": "US",
-      "tier": "leader",
-      "theme": "hyperscalers",
-      "theme_short": "하이퍼스케일러·AI",
-      "note": "AWS·Bedrock·Anthropic 투자",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 53.0,
-        "long": 64.1257624785618,
-        "composite": 57.325304991424716
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.2937534530982704,
+        "vol_z20": -1.5300307655032732,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1207,8 +784,55 @@
       "scores": {
         "short": 52.5,
         "mid": 57.5,
-        "long": 59.799494100949474,
-        "composite": 57.16979764037979
+        "long": 67.54949410094947,
+        "composite": 60.26979764037979
+      },
+      "label": "ACCUMULATE",
+      "label_quant": "ACCUMULATE",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.31316574825024,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra",
+      "country": "US",
+      "tier": "supporting",
+      "theme": "power_grid",
+      "theme_short": "전력·그리드",
+      "note": "원자력·가스 발전",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 57.5,
+        "long": 65.30416415208208,
+        "composite": 59.37166566083283
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -1223,7 +847,195 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.1171557915113077,
+        "vol_z20": -1.8416171265609922,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova",
+      "country": "US",
+      "tier": "leader",
+      "theme": "power_grid",
+      "theme_short": "전력·그리드",
+      "note": "전력기기·가스터빈 글로벌 리더",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 57.5,
+        "long": 65.0439362022269,
+        "composite": 59.26757448089076
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -2.351135234972646,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "country": "US",
+      "tier": "leader",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "AI 가속기 압도적 점유",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 62.0,
+        "long": 59.0,
+        "composite": 58.425000000000004
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -2.139418851186489,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom",
+      "country": "US",
+      "tier": "leader",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "ASIC·네트워킹·VMware",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 62.0,
+        "long": 59.0,
+        "composite": 58.425000000000004
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.1847538735148158,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron",
+      "country": "US",
+      "tier": "supporting",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "HBM3E·HBM4 진입",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 62.0,
+        "long": 59.0,
+        "composite": 58.425000000000004
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.8287281076391217,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1254,8 +1066,8 @@
       "scores": {
         "short": 52.5,
         "mid": 62.0,
-        "long": 54.25,
-        "composite": 56.525000000000006
+        "long": 59.0,
+        "composite": 58.425000000000004
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -1270,7 +1082,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.360787279113133,
+        "vol_z20": -1.5672300050559724,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1290,160 +1102,19 @@
       "in_focus": false
     },
     {
-      "ticker": "ETN",
-      "name": "Eaton",
-      "country": "US",
-      "tier": "supporting",
-      "theme": "power_grid",
-      "theme_short": "전력·그리드",
-      "note": "전력관리·배전",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 57.5,
-        "long": 56.660131654264454,
-        "composite": 55.91405266170578
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.3475363552664756,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "ORCL",
-      "name": "Oracle",
-      "country": "US",
-      "tier": "momentum",
-      "theme": "hyperscalers",
-      "theme_short": "하이퍼스케일러·AI",
-      "note": "AI 클라우드 RPO 폭증",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 57.5,
-        "long": 56.51728110599078,
-        "composite": 55.856912442396315
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.3177931035460004,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "country": "US",
-      "tier": "leader",
-      "theme": "hyperscalers",
-      "theme_short": "하이퍼스케일러·AI",
-      "note": "OpenAI 파트너·Azure AI",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 53.0,
-        "long": 57.89134255146576,
-        "composite": 54.8315370205863
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.4575770373394543,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "CIEN",
-      "name": "Ciena",
+      "ticker": "AMAT",
+      "name": "Applied Materials",
       "country": "US",
       "tier": "supporting",
       "theme": "semiconductors",
       "theme_short": "반도체·HBM·패키징",
-      "note": "광통신·데이터센터 인터커넥트(DCI), 800G/1.6T 사이클",
+      "note": "반도체 장비",
       "coingecko_id": "",
       "scores": {
-        "short": 54.75,
-        "mid": 57.5,
-        "long": 52.13762440975633,
-        "composite": 54.66754976390253
+        "short": 52.5,
+        "mid": 62.0,
+        "long": 59.0,
+        "composite": 58.425000000000004
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -1458,7 +1129,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.8257898826025817,
+        "vol_z20": -1.7868725800860634,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1478,66 +1149,19 @@
       "in_focus": false
     },
     {
-      "ticker": "ISRG",
-      "name": "Intuitive Surgical",
+      "ticker": "KLAC",
+      "name": "KLA",
       "country": "US",
-      "tier": "leader",
-      "theme": "embodied_ai",
-      "theme_short": "로보틱스·Embodied",
-      "note": "다빈치 수술로봇 독점",
-      "coingecko_id": "",
-      "scores": {
-        "short": 54.75,
-        "mid": 53.0,
-        "long": 55.75991976368209,
-        "composite": 54.541467905472835
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.16163122792811163,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "META",
-      "name": "Meta",
-      "country": "US",
-      "tier": "leader",
-      "theme": "hyperscalers",
-      "theme_short": "하이퍼스케일러·AI",
-      "note": "Llama·자체 ASIC·광고 ROI 회수",
+      "tier": "supporting",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "검사·계측",
       "coingecko_id": "",
       "scores": {
         "short": 52.5,
         "mid": 57.5,
-        "long": 53.07112329729519,
-        "composite": 54.47844931891808
+        "long": 62.65800686420147,
+        "composite": 58.313202745680584
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -1552,7 +1176,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.8810250591383113,
+        "vol_z20": -1.7602912653991343,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1572,19 +1196,19 @@
       "in_focus": false
     },
     {
-      "ticker": "EQIX",
-      "name": "Equinix",
+      "ticker": "ARM",
+      "name": "ARM Holdings",
       "country": "US",
       "tier": "supporting",
-      "theme": "hyperscalers",
-      "theme_short": "하이퍼스케일러·AI",
-      "note": "데이터센터 REIT, 글로벌 colocation 1위",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "데이터센터 CPU IP 침투",
       "coingecko_id": "",
       "scores": {
-        "short": 54.75,
-        "mid": 53.0,
-        "long": 55.553108808290155,
-        "composite": 54.45874352331606
+        "short": 52.5,
+        "mid": 57.5,
+        "long": 59.14096916299559,
+        "composite": 56.90638766519824
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -1599,7 +1223,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.77331048684554,
+        "vol_z20": -1.4023877527508082,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1630,8 +1254,8 @@
       "scores": {
         "short": 52.5,
         "mid": 57.5,
-        "long": 52.92263475660581,
-        "composite": 54.419053902642325
+        "long": 56.92263475660581,
+        "composite": 56.01905390264233
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -1646,7 +1270,477 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.0335113053219875,
+        "vol_z20": -1.083673660503858,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical",
+      "country": "US",
+      "tier": "leader",
+      "theme": "embodied_ai",
+      "theme_short": "로보틱스·Embodied",
+      "note": "다빈치 수술로봇 독점",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 53.0,
+        "long": 60.50991976368209,
+        "composite": 55.878967905472834
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.2421561255980524,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "ETN",
+      "name": "Eaton",
+      "country": "US",
+      "tier": "supporting",
+      "theme": "power_grid",
+      "theme_short": "전력·그리드",
+      "note": "전력관리·배전",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 57.5,
+        "long": 55.410131654264454,
+        "composite": 55.41405266170578
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -2.2048904342199864,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "country": "US",
+      "tier": "momentum",
+      "theme": "hyperscalers",
+      "theme_short": "하이퍼스케일러·AI",
+      "note": "AI 클라우드 RPO 폭증",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 57.5,
+        "long": 55.26728110599078,
+        "composite": 55.356912442396315
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.3341881441765469,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "EQIX",
+      "name": "Equinix",
+      "country": "US",
+      "tier": "supporting",
+      "theme": "hyperscalers",
+      "theme_short": "하이퍼스케일러·AI",
+      "note": "데이터센터 REIT, 글로벌 colocation 1위",
+      "coingecko_id": "",
+      "scores": {
+        "short": 54.75,
+        "mid": 53.0,
+        "long": 57.303108808290155,
+        "composite": 55.15874352331606
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -0.8528884777697586,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet",
+      "country": "US",
+      "tier": "leader",
+      "theme": "hyperscalers",
+      "theme_short": "하이퍼스케일러·AI",
+      "note": "Gemini·TPU 수직통합",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 53.0,
+        "long": 58.395794657338826,
+        "composite": 55.03331786293553
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.6012750976142243,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "CIEN",
+      "name": "Ciena",
+      "country": "US",
+      "tier": "supporting",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "광통신·데이터센터 인터커넥트(DCI), 800G/1.6T 사이클",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 57.5,
+        "long": 53.88762440975633,
+        "composite": 54.80504976390253
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.1833444295687519,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "country": "US",
+      "tier": "leader",
+      "theme": "hyperscalers",
+      "theme_short": "하이퍼스케일러·AI",
+      "note": "AWS·Bedrock·Anthropic 투자",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 53.0,
+        "long": 57.625762478561796,
+        "composite": 54.72530499142472
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.6570067524516685,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "country": "US",
+      "tier": "leader",
+      "theme": "hyperscalers",
+      "theme_short": "하이퍼스케일러·AI",
+      "note": "OpenAI 파트너·Azure AI",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 53.0,
+        "long": 56.64134255146576,
+        "composite": 54.3315370205863
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.6953197373268944,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "country": "US",
+      "tier": "supporting",
+      "theme": "vertical_ai",
+      "theme_short": "버티컬",
+      "note": "AI 기반 위협 탐지·EDR, AI 워크로드 보안 수혜",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 57.5,
+        "long": 52.487179196333955,
+        "composite": 54.244871678533585
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.4500327806578646,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "META",
+      "name": "Meta",
+      "country": "US",
+      "tier": "leader",
+      "theme": "hyperscalers",
+      "theme_short": "하이퍼스케일러·AI",
+      "note": "Llama·자체 ASIC·광고 ROI 회수",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 57.5,
+        "long": 51.82112329729519,
+        "composite": 53.97844931891808
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -2.1844693022055703,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1675,10 +1769,10 @@
       "note": "물류 자동화",
       "coingecko_id": "",
       "scores": {
-        "short": 47.75,
+        "short": 45.5,
         "mid": 57.5,
-        "long": 55.719970830631716,
-        "composite": 54.35048833225269
+        "long": 51.719970830631716,
+        "composite": 52.18798833225269
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -1693,7 +1787,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.49302037741826915,
+        "vol_z20": -1.1403984558754716,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1722,493 +1816,10 @@
       "note": "엔터프라이즈 워크플로우 AI",
       "coingecko_id": "",
       "scores": {
-        "short": 54.75,
-        "mid": 53.0,
-        "long": 54.404975051364836,
-        "composite": 53.999490020545934
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.953118052098543,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "005930",
-      "name": "삼성전자",
-      "country": "KR",
-      "tier": "leader",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "HBM3E 엔비디아 진입 여부 핵심",
-      "coingecko_id": "",
-      "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 58.5,
-        "composite": 53.400000000000006
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {},
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "country": "KR",
-      "tier": "leader",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "HBM3E·HBM4 선두",
-      "coingecko_id": "",
-      "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 58.5,
-        "composite": 53.400000000000006
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {},
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "ARM",
-      "name": "ARM Holdings",
-      "country": "US",
-      "tier": "supporting",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "데이터센터 CPU IP 침투",
-      "coingecko_id": "",
-      "scores": {
-        "short": 54.75,
-        "mid": 57.5,
-        "long": 48.39096916299559,
-        "composite": 53.16888766519824
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.8879265256535014,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "267260",
-      "name": "HD현대일렉트릭",
-      "country": "KR",
-      "tier": "leader",
-      "theme": "power_grid",
-      "theme_short": "전력·그리드",
-      "note": "송배전 변압기, 미국 수출 사이클",
-      "coingecko_id": "",
-      "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 56.5,
-        "composite": 52.6
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {},
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "298040",
-      "name": "효성중공업",
-      "country": "KR",
-      "tier": "supporting",
-      "theme": "power_grid",
-      "theme_short": "전력·그리드",
-      "note": "변압기·차단기",
-      "coingecko_id": "",
-      "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 56.5,
-        "composite": 52.6
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {},
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "007660",
-      "name": "이수페타시스",
-      "country": "KR",
-      "tier": "momentum",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "AI 가속기용 고다층 MLB",
-      "coingecko_id": "",
-      "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 56.5,
-        "composite": 52.6
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {},
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "CRM",
-      "name": "Salesforce",
-      "country": "US",
-      "tier": "supporting",
-      "theme": "vertical_ai",
-      "theme_short": "버티컬",
-      "note": "Agentforce",
-      "coingecko_id": "",
-      "scores": {
-        "short": 47.75,
-        "mid": 53.0,
-        "long": 54.509162686421675,
-        "composite": 52.29116507456867
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.7276085802426331,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "010120",
-      "name": "LS ELECTRIC",
-      "country": "KR",
-      "tier": "supporting",
-      "theme": "power_grid",
-      "theme_short": "전력·그리드",
-      "note": "전력기기·자동화",
-      "coingecko_id": "",
-      "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 54.25,
-        "composite": 51.7
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {},
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "006400",
-      "name": "삼성SDI",
-      "country": "KR",
-      "tier": "supporting",
-      "theme": "power_grid",
-      "theme_short": "전력·그리드",
-      "note": "데이터센터 ESS·배터리, AI 전력 수요 보조",
-      "coingecko_id": "",
-      "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 54.0,
-        "composite": 51.6
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {},
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "034020",
-      "name": "두산에너빌리티",
-      "country": "KR",
-      "tier": "momentum",
-      "theme": "power_grid",
-      "theme_short": "전력·그리드",
-      "note": "SMR·원자력 메인콘트랙터",
-      "coingecko_id": "",
-      "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 54.0,
-        "composite": 51.6
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {},
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "108860",
-      "name": "셀바스AI",
-      "country": "KR",
-      "tier": "momentum",
-      "theme": "vertical_ai",
-      "theme_short": "버티컬",
-      "note": "한국어 LLM·음성 AI",
-      "coingecko_id": "",
-      "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 54.0,
-        "composite": 51.6
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {},
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "country": "US",
-      "tier": "supporting",
-      "theme": "vertical_ai",
-      "theme_short": "버티컬",
-      "note": "AI 기반 위협 탐지·EDR, AI 워크로드 보안 수혜",
-      "coingecko_id": "",
-      "scores": {
         "short": 52.5,
-        "mid": 57.5,
-        "long": 45.487179196333955,
-        "composite": 51.44487167853359
+        "mid": 53.0,
+        "long": 50.154975051364836,
+        "composite": 51.73699002054593
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -2223,7 +1834,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.2249149035914353,
+        "vol_z20": -1.5738562867080947,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2270,7 +1881,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.2858111574161139,
+        "vol_z20": -0.040321597541690575,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2317,7 +1928,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.33286019526154814,
+        "vol_z20": 0.2811001008714513,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2364,7 +1975,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.1363063055428855,
+        "vol_z20": -1.8205258424813648,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2411,7 +2022,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.344023849877289,
+        "vol_z20": -2.5207372131718877,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2458,7 +2069,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.0757231236499607,
+        "vol_z20": -1.5763470139826874,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2505,7 +2116,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.6285616578314288,
+        "vol_z20": -1.8867595873522518,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2552,7 +2163,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.2973507261567334,
+        "vol_z20": -1.5781986131499404,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2563,6 +2174,348 @@
         "emoji": "🟢",
         "label": "정상",
         "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "267260",
+      "name": "HD현대일렉트릭",
+      "country": "KR",
+      "tier": "leader",
+      "theme": "power_grid",
+      "theme_short": "전력·그리드",
+      "note": "송배전 변압기, 미국 수출 사이클",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "298040",
+      "name": "효성중공업",
+      "country": "KR",
+      "tier": "supporting",
+      "theme": "power_grid",
+      "theme_short": "전력·그리드",
+      "note": "변압기·차단기",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "006400",
+      "name": "삼성SDI",
+      "country": "KR",
+      "tier": "supporting",
+      "theme": "power_grid",
+      "theme_short": "전력·그리드",
+      "note": "데이터센터 ESS·배터리, AI 전력 수요 보조",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "010120",
+      "name": "LS ELECTRIC",
+      "country": "KR",
+      "tier": "supporting",
+      "theme": "power_grid",
+      "theme_short": "전력·그리드",
+      "note": "전력기기·자동화",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "034020",
+      "name": "두산에너빌리티",
+      "country": "KR",
+      "tier": "momentum",
+      "theme": "power_grid",
+      "theme_short": "전력·그리드",
+      "note": "SMR·원자력 메인콘트랙터",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "country": "KR",
+      "tier": "leader",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "HBM3E 엔비디아 진입 여부 핵심",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "country": "KR",
+      "tier": "leader",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "HBM3E·HBM4 선두",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "042700",
+      "name": "한미반도체",
+      "country": "KR",
+      "tier": "leader",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "TC본더 사실상 독점",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "007660",
+      "name": "이수페타시스",
+      "country": "KR",
+      "tier": "momentum",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "AI 가속기용 고다층 MLB",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
         "flags": []
       },
       "guidance": null,
@@ -2583,8 +2536,8 @@
       "scores": {
         "short": 50.0,
         "mid": 50.0,
-        "long": 51.25,
-        "composite": 50.5
+        "long": 50.0,
+        "composite": 50.0
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -2621,8 +2574,8 @@
       "scores": {
         "short": 50.0,
         "mid": 50.0,
-        "long": 50.25,
-        "composite": 50.1
+        "long": 50.0,
+        "composite": 50.0
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -2659,8 +2612,8 @@
       "scores": {
         "short": 50.0,
         "mid": 50.0,
-        "long": 50.25,
-        "composite": 50.1
+        "long": 50.0,
+        "composite": 50.0
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -2697,8 +2650,8 @@
       "scores": {
         "short": 50.0,
         "mid": 50.0,
-        "long": 50.25,
-        "composite": 50.1
+        "long": 50.0,
+        "composite": 50.0
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -2724,19 +2677,57 @@
       "in_focus": false
     },
     {
-      "ticker": "307950",
-      "name": "현대오토에버",
+      "ticker": "108860",
+      "name": "셀바스AI",
       "country": "KR",
-      "tier": "supporting",
-      "theme": "embodied_ai",
-      "theme_short": "로보틱스·Embodied",
-      "note": "현대차 자율주행·차량 SW 플랫폼",
+      "tier": "momentum",
+      "theme": "vertical_ai",
+      "theme_short": "버티컬",
+      "note": "한국어 LLM·음성 AI",
       "coingecko_id": "",
       "scores": {
         "short": 50.0,
         "mid": 50.0,
-        "long": 50.25,
-        "composite": 50.1
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "328130",
+      "name": "루닛",
+      "country": "KR",
+      "tier": "momentum",
+      "theme": "vertical_ai",
+      "theme_short": "버티컬",
+      "note": "의료 영상 AI, FDA 승인·글로벌 진출",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -2769,6 +2760,82 @@
       "theme": "embodied_ai",
       "theme_short": "로보틱스·Embodied",
       "note": "수술로봇 신생",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "277810",
+      "name": "레인보우로보틱스",
+      "country": "KR",
+      "tier": "leader",
+      "theme": "embodied_ai",
+      "theme_short": "로보틱스·Embodied",
+      "note": "삼성 자회사화, 휴머노이드",
+      "coingecko_id": "",
+      "scores": {
+        "short": 50.0,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 50.0
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {},
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "데이터 부족 — 판단 보류.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "307950",
+      "name": "현대오토에버",
+      "country": "KR",
+      "tier": "supporting",
+      "theme": "embodied_ai",
+      "theme_short": "로보틱스·Embodied",
+      "note": "현대차 자율주행·차량 SW 플랫폼",
       "coingecko_id": "",
       "scores": {
         "short": 50.0,
@@ -2914,19 +2981,19 @@
       "in_focus": false
     },
     {
-      "ticker": "328130",
-      "name": "루닛",
-      "country": "KR",
-      "tier": "momentum",
+      "ticker": "CRM",
+      "name": "Salesforce",
+      "country": "US",
+      "tier": "supporting",
       "theme": "vertical_ai",
       "theme_short": "버티컬",
-      "note": "의료 영상 AI, FDA 승인·글로벌 진출",
+      "note": "Agentforce",
       "coingecko_id": "",
       "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 49.0,
-        "composite": 49.6
+        "short": 45.5,
+        "mid": 53.0,
+        "long": 48.009162686421675,
+        "composite": 49.12866507456867
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -2936,13 +3003,22 @@
         "risks": "",
         "next_trigger": ""
       },
-      "metrics": {},
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.1976892309404021,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
       "overheat": {
         "score": 0.0,
         "level": "normal",
         "emoji": "🟢",
         "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
         "flags": []
       },
       "guidance": null,
@@ -2979,7 +3055,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.5335232505144103,
+        "vol_z20": -2.553103337339169,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2990,44 +3066,6 @@
         "emoji": "🟢",
         "label": "정상",
         "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "277810",
-      "name": "레인보우로보틱스",
-      "country": "KR",
-      "tier": "leader",
-      "theme": "embodied_ai",
-      "theme_short": "로보틱스·Embodied",
-      "note": "삼성 자회사화, 휴머노이드",
-      "coingecko_id": "",
-      "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 43.0,
-        "composite": 47.2
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {},
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
         "flags": []
       },
       "guidance": null,
@@ -3046,10 +3084,10 @@
       "note": "SMR 옵션 가치, Sam Altman 후원",
       "coingecko_id": "",
       "scores": {
-        "short": 54.75,
+        "short": 52.5,
         "mid": 50.0,
-        "long": 37.0,
-        "composite": 45.9875
+        "long": 44.0,
+        "composite": 48.225
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -3064,7 +3102,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.7224614779783822,
+        "vol_z20": -1.308952531873576,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -3075,44 +3113,6 @@
         "emoji": "🟢",
         "label": "정상",
         "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "042700",
-      "name": "한미반도체",
-      "country": "KR",
-      "tier": "leader",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "TC본더 사실상 독점",
-      "coingecko_id": "",
-      "scores": {
-        "short": 50.0,
-        "mid": 50.0,
-        "long": 39.25,
-        "composite": 45.7
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {},
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "데이터 부족 — 판단 보류.",
         "flags": []
       },
       "guidance": null,
@@ -3133,8 +3133,8 @@
       "scores": {
         "short": 52.5,
         "mid": 44.0,
-        "long": 42.19767752269087,
-        "composite": 45.40407100907635
+        "long": 46.94767752269087,
+        "composite": 47.304071009076345
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -3149,7 +3149,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.0789316364089423,
+        "vol_z20": -1.445468559823213,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -3180,8 +3180,8 @@
       "scores": {
         "short": 54.75,
         "mid": 44.0,
-        "long": 22.0,
-        "composite": 37.8875
+        "long": 29.0,
+        "composite": 40.6875
       },
       "label": "TRIM",
       "label_quant": "TRIM",
@@ -3196,7 +3196,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.3489542602908004,
+        "vol_z20": -0.9219862529712426,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -3217,18 +3217,34 @@
     }
   ],
   "focus_tickers": [
-    "SMCI",
     "TSM",
-    "VRT",
+    "NBIS",
     "TLN",
-    "ALAB"
+    "ALAB",
+    "ASML"
   ],
   "top_news": [
     {
-      "title": "Carlsberg India Set to Debut as Liquor Makers Line Up IPOs",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
-      "summary": "Carlsberg India Ltd.’s trading debut on Thursday will set the tone for a wave of initial public offerings by alcoholic beverage makers seeking to tap growing demand for premium products in the world’s third-largest alcohol market.",
-      "published": "Thu, 24 Dec 2026 01:30:00 GMT",
+      "title": "Mexico’s Utility Grants Approval To 46 Renewable Energy Projects",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+      "summary": "Mexico’s state power utility Comision Federal de Electricidad granted approval to 46 renewable energy projects under its public-private partnership plan, paving the way for more clean energy generation to be added to the country’s strained grid.",
+      "published": "Thu, 24 Dec 2026 22:48:39 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "GEV"
+      ],
+      "matched_names": [
+        "GE Vernova"
+      ],
+      "matched_themes": [
+        "power_grid"
+      ]
+    },
+    {
+      "title": "Bloomberg News Now",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+      "summary": "Bloomberg News Now \n\n-Wall Street Closes Higher on Christmas Eve\n-East Coast Braces for Heavy Rain and Strong Winds\n-High Winds Trigger Ground Stops and Flight Disruptions\n-US Signals Signing of Chip Export Bill Amid China Truce\n-Crude Oil and Diesel Prices Pull Back\n-Ukraine Reports Calm Start to Christmas Ceasefire with Violations\n (Source: Bloomberg)",
+      "published": "Thu, 24 Dec 2026 20:00:49 GMT",
       "source": "Bloomberg Markets",
       "matched_tickers": [
         "GEV",
@@ -3243,10 +3259,26 @@
       ]
     },
     {
-      "title": "Stock Brokers Enlist AI Trading Bots to Fuel Retail Trading Boom",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom",
-      "summary": "Artificial intelligence tools have proven to be a hit with retail stock traders from New York to Sydney, with more than two million clients of four major brokerages adopting the firms’ chatbots and agents this year.",
-      "published": "Thu, 24 Dec 2026 01:00:09 GMT",
+      "title": "Strong, Unusually Warm Storm Lashes Northeastern US",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/strong-unusually-warm-storm-lashes-northeastern-us-video",
+      "summary": "A strong, unusually warm storm system is lashing the Northeastern US with rain and high winds on Christmas Eve, disrupting holiday air travel on one of the busiest days of the year. (Source: Bloomberg)",
+      "published": "Thu, 24 Dec 2026 19:06:12 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "ARM"
+      ],
+      "matched_names": [
+        "ARM Holdings"
+      ],
+      "matched_themes": [
+        "semiconductors"
+      ]
+    },
+    {
+      "title": "US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+      "summary": "The S&amp;P 500 rose on Thursday to notch its first back-to-back weekly gains since early September, fueled in part by a continuing rebound in artificial intelligence stocks.",
+      "published": "Wed, 23 Dec 2026 22:23:07 GMT",
       "source": "Bloomberg Markets",
       "matched_tickers": [
         "GEV",
@@ -3261,61 +3293,10 @@
       ]
     },
     {
-      "title": "US and China Agree to Extend Trade Truce",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-24/us-and-china-agree-to-extend-trade-truce-video",
-      "summary": "The US and China agreed to extend their trade truce by six more months, giving the two sides additional time to negotiate disagreements over tariffs. It comes as the ongoing Nvidia scandal and a move from Congress to impose new export controls threaten to inflame tensions anew. Bloomberg’s Derek Wallbank reports. (Source: Bloomberg)",
-      "published": "Thu, 24 Dec 2026 00:49:59 GMT",
-      "source": "Bloomberg Markets",
-      "matched_tickers": [
-        "010120",
-        "NVDA"
-      ],
-      "matched_names": [
-        "LS ELECTRIC",
-        "NVIDIA"
-      ],
-      "matched_themes": [
-        "power_grid",
-        "semiconductors"
-      ]
-    },
-    {
-      "title": "US Stocks Rally as Nvidia Rebounds, China Trade Truce Extended",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
-      "summary": "US stocks closed higher on Wednesday in their last full day of trading this holiday-shortened week, as shares in Nvidia Corp. and other chipmakers rebounded and traders welcomed an extended US-China trade truce.",
-      "published": "Wed, 23 Dec 2026 13:22:28 GMT",
-      "source": "Bloomberg Markets",
-      "matched_tickers": [
-        "NVDA"
-      ],
-      "matched_names": [
-        "NVIDIA"
-      ],
-      "matched_themes": [
-        "semiconductors"
-      ]
-    },
-    {
-      "title": "US Stocks Close Higher in Tech-Fueled Rally: Markets Wrap",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-      "summary": "Stocks rose on Wednesday in a tech-led rally as US economic data showed growth remains strong, with investors also cheering an agreement between the US and China to extend their trade truce to July 2027.",
-      "published": "Tue, 22 Dec 2026 22:05:38 GMT",
-      "source": "Bloomberg Markets",
-      "matched_tickers": [
-        "010120"
-      ],
-      "matched_names": [
-        "LS ELECTRIC"
-      ],
-      "matched_themes": [
-        "power_grid"
-      ]
-    },
-    {
-      "title": "Treasuries Steady as PCE Inflation Affirms Outlook for Fed Hikes",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
-      "summary": "Treasuries drifted in a narrow range after the Federal Reserve’s preferred inflation gauge came in slightly higher than economists expected, cementing the bond market’s outlook for further interest-rate hikes in the new year.",
-      "published": "Wed, 23 Dec 2026 11:33:12 GMT",
+      "title": "‘Dunesday’ Boosts Holiday Box Office",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/-dunesday-boosts-holiday-box-office-video",
+      "summary": "Hollywood’s box office has topped $10 billion for the first time since 2019, marking a major milestone in the industry’s comeback. \"Avengers: Doomsday\" and \"Dune: Part Three\" fueled the highest-grossing domestic weekend in Hollywood history. Daniel Loria, senior vice president at The Boxoffice Company, joins Bloomberg TV and Radio to discuss the industry’s recovery and outlook for 2027. (Source: Bloomberg)",
+      "published": "Thu, 24 Dec 2026 17:54:07 GMT",
       "source": "Bloomberg Markets",
       "matched_tickers": [
         "GEV"
@@ -3328,10 +3309,10 @@
       ]
     },
     {
-      "title": "Pension Funds Warn Cyber Spending Will Eat Into Company Profits",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
-      "summary": "Top Australian pension fund investment bosses say the surge in global cyberattacks will force companies to take an earnings hit as they ramp up spending on digital defenses.",
-      "published": "Wed, 23 Dec 2026 20:00:00 GMT",
+      "title": "Soy Steady as Market Weighs Extension of US-China Trade Truce",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/corn-edges-higher-on-strong-us-export-sales-and-ethanol-output",
+      "summary": "Soybean futures were steady in pre-holiday trading as the market digested a six-month extension of the US-China trade truce.",
+      "published": "Thu, 24 Dec 2026 05:28:41 GMT",
       "source": "Bloomberg Markets",
       "matched_tickers": [
         "GEV"
@@ -3344,19 +3325,17 @@
       ]
     },
     {
-      "title": "Judge Sees Strong Case of Fraud Involving Radiant World",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/radiant-world-boss-fails-to-lift-asset-freeze-in-fraud-claim",
-      "summary": "A London judge said he saw evidence showing a “strong case” to support allegations of fraud involving iron ore traders Radiant World and Sapphire Minmetals and their two bosses, as he ruled to uphold a global freezing order against them.",
-      "published": "Wed, 23 Dec 2026 14:28:38 GMT",
+      "title": "LME Makes Fourth Aluminum Market Intervention to Ease Crunch",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze",
+      "summary": "The London Metal Exchange made a fourth intervention in the trading of aluminum as a protracted market squeeze continues to expose producers and traders to potential losses.",
+      "published": "Thu, 24 Dec 2026 15:18:18 GMT",
       "source": "Bloomberg Markets",
       "matched_tickers": [
         "GEV",
-        "010120",
         "META"
       ],
       "matched_names": [
         "GE Vernova",
-        "LS ELECTRIC",
         "Meta"
       ],
       "matched_themes": [
@@ -3365,34 +3344,52 @@
       ]
     },
     {
-      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
-      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
-      "published": "Fri, 18 Dec 2026 12:41:17 GMT",
-      "source": "Earnings",
+      "title": "Stocks edge higher following US-China trade truce extension",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video",
+      "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day than \"Bloomberg Surveillance.\" (Source: Bloomberg)",
+      "published": "Thu, 24 Dec 2026 16:16:58 GMT",
+      "source": "Bloomberg Markets",
       "matched_tickers": [
-        "MU"
+        "GEV"
       ],
       "matched_names": [
-        "Micron"
+        "GE Vernova"
       ],
       "matched_themes": [
-        "semiconductors"
+        "power_grid"
       ]
     },
     {
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "published": "Fri, 18 Dec 2026 10:25:10 GMT",
-      "source": "Earnings",
+      "title": "Chelsea Clock Company Bets on Market For Heritage Pieces",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/chelsea-clock-company-bets-on-market-for-heritage-pieces-video",
+      "summary": "Arthur Steinert, president of Chelsea Clock at Chelsea Holdings Group, said that there is still a market for the timepieces including with the US government and military and that it is still a 'premium American gift' even in the age of smartwatches and AI. Steinert said that Chelsea Clock, which has been operating for over a hundred years, is still training clockmakers, including Gen Y and Gen Z employees who don't want to work in an AI workforce. (Source: Bloomberg)",
+      "published": "Thu, 24 Dec 2026 15:54:45 GMT",
+      "source": "Bloomberg Markets",
       "matched_tickers": [
         "GEV",
-        "MU"
+        "010120"
       ],
       "matched_names": [
         "GE Vernova",
-        "Micron"
+        "LS ELECTRIC"
+      ],
+      "matched_themes": [
+        "power_grid"
+      ]
+    },
+    {
+      "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video",
+      "summary": "On this episode of Stock Movers:\n\n- Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure (XIFR)for $11 per unit in cash. XPLR Infrastructure shares surged around 95% premarket after a brief trading halt.\n\n- SK Hynix (000600 KS) will commit 13.4t won ($10b) to an AI and semiconductor investment fund to participate in the long-term growth of the AI industry and boost investment returns, the company said in a filing.\n\n- Nissan Motor (7267  JP) shares jumped the most in",
+      "published": "Thu, 24 Dec 2026 15:41:47 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "GEV",
+        "ARM"
+      ],
+      "matched_names": [
+        "GE Vernova",
+        "ARM Holdings"
       ],
       "matched_themes": [
         "power_grid",
