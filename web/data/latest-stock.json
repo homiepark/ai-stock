@@ -1,7 +1,7 @@
 {
   "asset_class": "stock",
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31 01:48 UTC",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01 01:58 UTC",
   "version": "0.1.0",
   "universe_size": 69,
   "us_count": 49,
@@ -9,33 +9,33 @@
   "macro": {
     "DGS10": {
       "name": "US 10Y Treasury Yield",
-      "value": 0.5056000232696534,
-      "change": -0.0015797584514770182
+      "value": 0.5199999809265137,
+      "change": 0.028480927599127848
     },
     "DTWEXBGS": {
       "name": "US Dollar Index",
-      "value": 106.98400115966797,
-      "change": 0.0016290947013528764
+      "value": 107.4469985961914,
+      "change": 0.00417755697375146
     },
     "VIXCLS": {
       "name": "VIX",
-      "value": 16.81999969482422,
-      "change": 0.08167199283033177
+      "value": 17.690000534057617,
+      "change": 0.05172418876446897
     },
     "NASDAQCOM": {
       "name": "NASDAQ Composite",
-      "value": 24729.818359375,
-      "change": -0.008281560201641665
+      "value": 24493.16796875,
+      "change": -0.009569513274238434
     },
     "KOSPI": {
       "name": "KOSPI",
-      "value": null,
-      "change": null
+      "value": 5177.7998046875,
+      "change": -0.011575991592350158
     },
     "USDKRW": {
       "name": "USD/KRW",
-      "value": 1332.77001953125,
-      "change": 0.0016684608783263941
+      "value": 1333.6099853515625,
+      "change": 0.0022997530428355726
     }
   },
   "theme_rankings": [
@@ -189,7 +189,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.0890116133269594,
+        "vol_z20": -1.0147408448842767,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -236,7 +236,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.4238287824335079,
+        "vol_z20": -1.1272346320829207,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -283,7 +283,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.8647631923991637,
+        "vol_z20": -0.889329006436041,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -330,7 +330,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.7752644302860549,
+        "vol_z20": -0.3769574077438485,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -359,15 +359,15 @@
       "note": "PCIe 리타이머·CXL 스위치",
       "coingecko_id": "",
       "scores": {
-        "short": 52.5,
+        "short": 54.75,
         "mid": 62.0,
         "long": 72.5,
-        "composite": 63.825
+        "composite": 64.3875
       },
       "label": "ACCUMULATE",
       "label_quant": "ACCUMULATE",
       "narrative": {
-        "summary": "Astera Labs: 정량 종합 64점, 라벨 ACCUMULATE. 단기 52 / 중기 62 / 장기 72. (LLM 미연결 — 정량 요약만 표기)",
+        "summary": "Astera Labs: 정량 종합 64점, 라벨 ACCUMULATE. 단기 55 / 중기 62 / 장기 72. (LLM 미연결 — 정량 요약만 표기)",
         "entry_guide": "API 키 미설정 — 진입 가이드 자동 생성 불가",
         "risks": "LLM 서술 미생성. 정량 점수만 참고할 것",
         "next_trigger": "다음 어닝 발표"
@@ -377,7 +377,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.0681471349369585,
+        "vol_z20": -0.8904076524885666,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -424,7 +424,101 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.6728351454515807,
+        "vol_z20": -0.9993948693152161,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius",
+      "country": "US",
+      "tier": "momentum",
+      "theme": "hyperscalers",
+      "theme_short": "하이퍼스케일러·AI",
+      "note": "유럽 AI 클라우드",
+      "coingecko_id": "",
+      "scores": {
+        "short": 54.75,
+        "mid": 62.0,
+        "long": 68.0,
+        "composite": 62.587500000000006
+      },
+      "label": "ACCUMULATE",
+      "label_quant": "ACCUMULATE",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -0.8894230946686847,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista Networks",
+      "country": "US",
+      "tier": "momentum",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "AI 데이터센터 네트워킹 스위치 1위, Meta·MSFT 핵심 공급",
+      "coingecko_id": "",
+      "scores": {
+        "short": 54.75,
+        "mid": 62.0,
+        "long": 67.25,
+        "composite": 62.28750000000001
+      },
+      "label": "ACCUMULATE",
+      "label_quant": "ACCUMULATE",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -0.8261491061158466,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -471,54 +565,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": 0.5447110868077857,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "NBIS",
-      "name": "Nebius",
-      "country": "US",
-      "tier": "momentum",
-      "theme": "hyperscalers",
-      "theme_short": "하이퍼스케일러·AI",
-      "note": "유럽 AI 클라우드",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 62.0,
-        "long": 68.0,
-        "composite": 62.025000000000006
-      },
-      "label": "ACCUMULATE",
-      "label_quant": "ACCUMULATE",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.2397153785103028,
+        "vol_z20": -0.37644644124228693,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -565,7 +612,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.9470888028360063,
+        "vol_z20": -0.8410095624441266,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -612,148 +659,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.0093896503503867,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "ANET",
-      "name": "Arista Networks",
-      "country": "US",
-      "tier": "momentum",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "AI 데이터센터 네트워킹 스위치 1위, Meta·MSFT 핵심 공급",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 62.0,
-        "long": 67.25,
-        "composite": 61.72500000000001
-      },
-      "label": "ACCUMULATE",
-      "label_quant": "ACCUMULATE",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.0901008695538859,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "MU",
-      "name": "Micron",
-      "country": "US",
-      "tier": "supporting",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "HBM3E·HBM4 진입",
-      "coingecko_id": "",
-      "scores": {
-        "short": 54.75,
-        "mid": 62.0,
-        "long": 65.5,
-        "composite": 61.587500000000006
-      },
-      "label": "ACCUMULATE",
-      "label_quant": "ACCUMULATE",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.9009304783259495,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "CRWV",
-      "name": "CoreWeave",
-      "country": "US",
-      "tier": "momentum",
-      "theme": "hyperscalers",
-      "theme_short": "하이퍼스케일러·AI",
-      "note": "AI 전용 GPU 클라우드 IPO 종목",
-      "coingecko_id": "",
-      "scores": {
-        "short": 54.75,
-        "mid": 62.0,
-        "long": 65.0,
-        "composite": 61.3875
-      },
-      "label": "ACCUMULATE",
-      "label_quant": "ACCUMULATE",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.8571781619807419,
+        "vol_z20": -1.2026300621765276,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -800,7 +706,54 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.5416737357208015,
+        "vol_z20": -1.2971282318460873,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "country": "US",
+      "tier": "momentum",
+      "theme": "hyperscalers",
+      "theme_short": "하이퍼스케일러·AI",
+      "note": "AI 전용 GPU 클라우드 IPO 종목",
+      "coingecko_id": "",
+      "scores": {
+        "short": 52.5,
+        "mid": 62.0,
+        "long": 65.0,
+        "composite": 60.825
+      },
+      "label": "ACCUMULATE",
+      "label_quant": "ACCUMULATE",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -1.2833746897905998,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -847,7 +800,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.7758243825938207,
+        "vol_z20": -1.5732955125843369,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -894,7 +847,54 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.7146615148230093,
+        "vol_z20": -0.6401831046910114,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron",
+      "country": "US",
+      "tier": "supporting",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "HBM3E·HBM4 진입",
+      "coingecko_id": "",
+      "scores": {
+        "short": 47.75,
+        "mid": 62.0,
+        "long": 65.5,
+        "composite": 59.837500000000006
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -0.7466988312429933,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -941,7 +941,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.1766010333672674,
+        "vol_z20": -1.290653789721443,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -988,7 +988,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.7060560944759561,
+        "vol_z20": -0.5188049247911968,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1035,7 +1035,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.7457142383467491,
+        "vol_z20": -0.8375096570540691,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1082,7 +1082,54 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.9176681808887133,
+        "vol_z20": -0.8653342143312355,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA",
+      "country": "US",
+      "tier": "supporting",
+      "theme": "semiconductors",
+      "theme_short": "반도체·HBM·패키징",
+      "note": "검사·계측",
+      "coingecko_id": "",
+      "scores": {
+        "short": 54.75,
+        "mid": 57.5,
+        "long": 60.90800686420147,
+        "composite": 58.17570274568059
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -0.7929170998515483,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1129,7 +1176,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.7684316464439546,
+        "vol_z20": -0.665769452379723,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1176,54 +1223,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.35333174799757244,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA",
-      "country": "US",
-      "tier": "supporting",
-      "theme": "semiconductors",
-      "theme_short": "반도체·HBM·패키징",
-      "note": "검사·계측",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 57.5,
-        "long": 60.90800686420147,
-        "composite": 57.61320274568059
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.1089032290322671,
+        "vol_z20": 0.08943251538286028,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1270,7 +1270,54 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.8193402860206388,
+        "vol_z20": -0.9910899984010582,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "ETN",
+      "name": "Eaton",
+      "country": "US",
+      "tier": "supporting",
+      "theme": "power_grid",
+      "theme_short": "전력·그리드",
+      "note": "전력관리·배전",
+      "coingecko_id": "",
+      "scores": {
+        "short": 54.75,
+        "mid": 57.5,
+        "long": 56.660131654264454,
+        "composite": 56.47655266170578
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -0.98051513125214,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1317,101 +1364,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.5962304591787555,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "SYM",
-      "name": "Symbotic",
-      "country": "US",
-      "tier": "momentum",
-      "theme": "embodied_ai",
-      "theme_short": "로보틱스·Embodied",
-      "note": "물류 자동화",
-      "coingecko_id": "",
-      "scores": {
-        "short": 54.75,
-        "mid": 57.5,
-        "long": 55.719970830631716,
-        "composite": 56.10048833225269
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -0.5080444748686566,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "ETN",
-      "name": "Eaton",
-      "country": "US",
-      "tier": "supporting",
-      "theme": "power_grid",
-      "theme_short": "전력·그리드",
-      "note": "전력관리·배전",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 57.5,
-        "long": 56.660131654264454,
-        "composite": 55.91405266170578
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.1203875213621581,
+        "vol_z20": -0.773605966047754,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1458,7 +1411,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.8383395111984887,
+        "vol_z20": -0.8016557218855929,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1505,7 +1458,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.6278010586046809,
+        "vol_z20": 0.17451596188259227,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1552,7 +1505,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.6723370847838168,
+        "vol_z20": -0.3699715610133692,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1599,7 +1552,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.7472464255845422,
+        "vol_z20": -0.5997683398607402,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1646,7 +1599,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.5839031503291394,
+        "vol_z20": -0.5372104263108616,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1693,7 +1646,54 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.824232746428873,
+        "vol_z20": -0.5068683426627694,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "SYM",
+      "name": "Symbotic",
+      "country": "US",
+      "tier": "momentum",
+      "theme": "embodied_ai",
+      "theme_short": "로보틱스·Embodied",
+      "note": "물류 자동화",
+      "coingecko_id": "",
+      "scores": {
+        "short": 47.75,
+        "mid": 57.5,
+        "long": 55.719970830631716,
+        "composite": 54.35048833225269
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -0.5296226187342199,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1740,7 +1740,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.6690500183577127,
+        "vol_z20": -0.8293345487845875,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1787,7 +1787,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.7080338889202066,
+        "vol_z20": -0.3182332288629961,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -1910,7 +1910,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.7175516658030577,
+        "vol_z20": -0.9243774723893982,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2071,7 +2071,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": 0.05588953970198116,
+        "vol_z20": -0.37881401549879545,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2243,6 +2243,100 @@
       "in_focus": false
     },
     {
+      "ticker": "TQQQ",
+      "name": "TQQQ (3x QQQ)",
+      "country": "US",
+      "tier": "leader",
+      "theme": "leveraged",
+      "theme_short": "레버리지",
+      "note": "나스닥100 3배. 시총·거래량 1위 레버리지 ETF",
+      "coingecko_id": "",
+      "scores": {
+        "short": 54.75,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 51.1875
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -0.6468487584605995,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
+      "ticker": "NVDU",
+      "name": "NVDU (2x NVDA)",
+      "country": "US",
+      "tier": "supporting",
+      "theme": "leveraged",
+      "theme_short": "레버리지",
+      "note": "NVDL 대안. 운용사 다름",
+      "coingecko_id": "",
+      "scores": {
+        "short": 54.75,
+        "mid": 50.0,
+        "long": 50.0,
+        "composite": 51.1875
+      },
+      "label": "HOLD",
+      "label_quant": "HOLD",
+      "narrative": {
+        "summary": "",
+        "entry_guide": "",
+        "risks": "",
+        "next_trigger": ""
+      },
+      "metrics": {
+        "last_close": null,
+        "rsi14": null,
+        "ma50": null,
+        "ma200": null,
+        "vol_z20": -0.7455500737900439,
+        "ret_5d": null,
+        "ret_20d": null,
+        "ret_60d": null
+      },
+      "overheat": {
+        "score": 0.0,
+        "level": "normal",
+        "emoji": "🟢",
+        "label": "정상",
+        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
+        "flags": []
+      },
+      "guidance": null,
+      "trade_plan": null,
+      "derivatives": null,
+      "multi_tf": null,
+      "in_focus": false
+    },
+    {
       "ticker": "TSLL",
       "name": "TSLL (2x TSLA)",
       "country": "US",
@@ -2270,7 +2364,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.9570029052647107,
+        "vol_z20": -0.19204885328993032,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2317,7 +2411,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.5524875275187949,
+        "vol_z20": 0.12735228835400383,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2364,54 +2458,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.5251157229609713,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "TQQQ",
-      "name": "TQQQ (3x QQQ)",
-      "country": "US",
-      "tier": "leader",
-      "theme": "leveraged",
-      "theme_short": "레버리지",
-      "note": "나스닥100 3배. 시총·거래량 1위 레버리지 ETF",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 50.0,
-        "long": 50.0,
-        "composite": 50.625
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.017706836530597,
+        "vol_z20": -0.3645115227643795,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2458,7 +2505,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.2276059547036255,
+        "vol_z20": -1.0481360442995677,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2505,54 +2552,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.1041120863519949,
-        "ret_5d": null,
-        "ret_20d": null,
-        "ret_60d": null
-      },
-      "overheat": {
-        "score": 0.0,
-        "level": "normal",
-        "emoji": "🟢",
-        "label": "정상",
-        "guidance": "진입 OK. 종합 점수가 좋다면 매수 검토.",
-        "flags": []
-      },
-      "guidance": null,
-      "trade_plan": null,
-      "derivatives": null,
-      "multi_tf": null,
-      "in_focus": false
-    },
-    {
-      "ticker": "NVDU",
-      "name": "NVDU (2x NVDA)",
-      "country": "US",
-      "tier": "supporting",
-      "theme": "leveraged",
-      "theme_short": "레버리지",
-      "note": "NVDL 대안. 운용사 다름",
-      "coingecko_id": "",
-      "scores": {
-        "short": 52.5,
-        "mid": 50.0,
-        "long": 50.0,
-        "composite": 50.625
-      },
-      "label": "HOLD",
-      "label_quant": "HOLD",
-      "narrative": {
-        "summary": "",
-        "entry_guide": "",
-        "risks": "",
-        "next_trigger": ""
-      },
-      "metrics": {
-        "last_close": null,
-        "rsi14": null,
-        "ma50": null,
-        "ma200": null,
-        "vol_z20": -1.0914913061360656,
+        "vol_z20": -1.1487826669778032,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -2961,10 +2961,10 @@
       "note": "하락에 베팅. 보험용·단기 헤지",
       "coingecko_id": "",
       "scores": {
-        "short": 45.5,
+        "short": 47.75,
         "mid": 50.0,
         "long": 50.0,
-        "composite": 48.875
+        "composite": 49.4375
       },
       "label": "HOLD",
       "label_quant": "HOLD",
@@ -2979,7 +2979,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -1.1729476337304028,
+        "vol_z20": -0.6335287326836001,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -3102,7 +3102,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.032680867688491606,
+        "vol_z20": -0.43856289314328245,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -3149,7 +3149,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.8131590795577254,
+        "vol_z20": -0.48670479386360793,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -3196,7 +3196,7 @@
         "rsi14": null,
         "ma50": null,
         "ma200": null,
-        "vol_z20": -0.8135708246007999,
+        "vol_z20": -0.7329570965399561,
         "ret_5d": null,
         "ret_20d": null,
         "ret_60d": null
@@ -3217,17 +3217,83 @@
     }
   ],
   "focus_tickers": [
+    "ALAB",
     "VRT",
-    "SMCI",
     "TSM",
-    "TLN",
-    "ALAB"
+    "SMCI",
+    "TLN"
   ],
   "top_news": [
     {
-      "title": "Asian Stocks Drop in Thin Trading, Oil Advances: Markets Wrap",
+      "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+      "summary": "Chief economist Lou Crandall recalls the day he saw the stock market crash in 1987 and how that led him to propose to his wife. Listen to his full conversation on this episode of Odd Lots with Tracy Alloway and Joe Wiesenthal.  (Source: Bloomberg)",
+      "published": "Thu, 31 Dec 2026 23:00:05 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "GEV",
+        "010120"
+      ],
+      "matched_names": [
+        "GE Vernova",
+        "LS ELECTRIC"
+      ],
+      "matched_themes": [
+        "power_grid"
+      ]
+    },
+    {
+      "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+      "summary": "The “bear market in diversification” continues to live up to its name.",
+      "published": "Thu, 31 Dec 2026 21:44:04 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "010120"
+      ],
+      "matched_names": [
+        "LS ELECTRIC"
+      ],
+      "matched_themes": [
+        "power_grid"
+      ]
+    },
+    {
+      "title": "Stocks Slide as Oil Surges on Fresh War Worries",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+      "summary": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027. The S&amp;P 500 Index fell 0.9% to notch a four-month losing streak, though the benchmark gained 6.1% for the year. The Nasdaq 100 was down 1.1% on the session. The yield on 10-year Treasuries climbed to 5.2%, the highest closing level for the final trading day of any",
+      "published": "Thu, 31 Dec 2026 21:42:53 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "GEV"
+      ],
+      "matched_names": [
+        "GE Vernova"
+      ],
+      "matched_themes": [
+        "power_grid"
+      ]
+    },
+    {
+      "title": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+      "summary": "US stocks closed out the year with their worst final trading day in more than a decade as investors assessed a fresh spate of inflation triggers, from soaring copper prices on new US tariffs to surging oil on a report of fresh military strikes on Iran. A spike in Treasury yields added to pressures.",
+      "published": "Thu, 31 Dec 2026 12:44:18 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "GEV"
+      ],
+      "matched_names": [
+        "GE Vernova"
+      ],
+      "matched_themes": [
+        "power_grid"
+      ]
+    },
+    {
+      "title": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
       "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-      "summary": "Asian stocks slipped in thin year-end trading as the prospect of higher interest rates and lingering concerns about the technology sector damped sentiment. Oil rallied on geopolitical tensions.",
+      "summary": "US stocks and Treasuries tumbled as crude oil climbed on the last day of the year, with tensions in the Middle East, doubts over the technology sector and potential Federal Reserve interest-rate hikes clouding the outlook for 2027.",
       "published": "Wed, 30 Dec 2026 22:16:28 GMT",
       "source": "Bloomberg Markets",
       "matched_tickers": [
@@ -3241,9 +3307,25 @@
       ]
     },
     {
-      "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+      "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
+      "summary": "The S&amp;P 500 is on track for a historically weak year-end. The gauge was down about 1.5% month-to-date as of midday; if it closes out the month with a decline, it will be the first time the S&amp;P 500 dropped in September, October, November and December in data back to 1941. Equities were in line for a “bout of risk aversion” given the tarrifs announcement and rising yields, said RSM chief economist Joseph Brusuelas. “2026 ends much the same as it began, with tariffs causing inflation amid a",
+      "published": "Thu, 31 Dec 2026 20:43:19 GMT",
+      "source": "Bloomberg Markets",
+      "matched_tickers": [
+        "GEV"
+      ],
+      "matched_names": [
+        "GE Vernova"
+      ],
+      "matched_themes": [
+        "power_grid"
+      ]
+    },
+    {
+      "title": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
       "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
-      "summary": "As oil prices close out their biggest annual increase in five years, traders are bracing for a 2027 that threatens both oversupply and tumult in equal measure.",
+      "summary": "Oil is closing out 2026 with another jolt as prices were lifted on the last day of trading by a report that the US may resume attacks on Iran, leaving the market bracing for more geopolitical tumult even as forecasters predict oversupply in the new year.",
       "published": "Wed, 30 Dec 2026 23:01:59 GMT",
       "source": "Bloomberg Markets",
       "matched_tickers": [
@@ -3257,10 +3339,10 @@
       ]
     },
     {
-      "title": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
-      "summary": "Copper is heading for its first annual decline since 2022, even as buyers scramble for supplies, capping a turbulent year in which trade barriers and wild swings in enthusiasm over artificial intelligence have upended the global market.",
-      "published": "Thu, 31 Dec 2026 00:58:55 GMT",
+      "title": "S&P 500 Sinks to Key Options Level as Expiration Approaches",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/s-p-500-sinks-toward-key-options-level-as-expiration-approaches",
+      "summary": "The drop in stocks Thursday took the S&amp;P 500 down to a large options position that expires at the end of the session, potentially adding volatility to already-thin year-end trading.",
+      "published": "Thu, 31 Dec 2026 15:57:01 GMT",
       "source": "Bloomberg Markets",
       "matched_tickers": [
         "GEV"
@@ -3273,102 +3355,19 @@
       ]
     },
     {
-      "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-      "summary": "Gold was heading for its biggest annual loss since 2013, capping a tumultuous year in which the US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy have fueled an extraordinary reversal for precious metals.",
-      "published": "Thu, 31 Dec 2026 00:22:11 GMT",
+      "title": "Chanel CEO Leena Nair on Preserving Heritage, AI & Leadership | The David Rubenstein Show",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-10/chanel-ceo-leena-nair-the-david-rubenstein-show-video",
+      "summary": "Chanel Global CEO Leena Nair sits down with David Rubenstein to discuss the iconic luxury brand's heritage, business in Asia and billions invested in boutiques, craftsmanship and creative talent. Nair also reflects on her unconventional path to leading one of the world's most recognizable fashion houses, Chanel's approach to AI and its commitment to supporting women and girls through Fondation CHANEL. She's on this week's episode of The David Rubenstein Show: Peer to Peer Conversations. This int",
+      "published": "Thu, 10 Dec 2026 13:53:22 GMT",
       "source": "Bloomberg Markets",
       "matched_tickers": [
         "GEV",
-        "010120",
-        "META"
-      ],
-      "matched_names": [
-        "GE Vernova",
-        "LS ELECTRIC",
-        "Meta"
-      ],
-      "matched_themes": [
-        "power_grid",
-        "hyperscalers"
-      ]
-    },
-    {
-      "title": "Chinese Stocks Cap Bruising Year as AI Boom Fades, Spending Lags",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-stocks-cap-bruising-year-as-ai-boom-fades-spending-lags",
-      "summary": "Chinese stocks are ending the year on a dour note, as early optimism fueled by AI-driven gains gave way to pressure from a sluggish economy, geopolitical concerns, and stiff competition from other Asian markets.",
-      "published": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "source": "Bloomberg Markets",
-      "matched_tickers": [
-        "GEV"
-      ],
-      "matched_names": [
-        "GE Vernova"
-      ],
-      "matched_themes": [
-        "power_grid"
-      ]
-    },
-    {
-      "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
-      "summary": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead. The Nasdaq 100 Index and the S&amp;P 500 Index closed down 0.7% and 0.8%, respectively. The Philadelphia Semiconductor Index, known as the SOX, dipped 1.5%. SpaceX retreated 2.3% after the New York Times reported engineers at the company co",
-      "published": "Wed, 30 Dec 2026 21:20:50 GMT",
-      "source": "Bloomberg Markets",
-      "matched_tickers": [
-        "GEV",
-        "010120",
-        "NVDA",
-        "META"
-      ],
-      "matched_names": [
-        "GE Vernova",
-        "LS ELECTRIC",
-        "NVIDIA",
-        "Meta"
-      ],
-      "matched_themes": [
-        "power_grid",
-        "semiconductors",
-        "hyperscalers"
-      ]
-    },
-    {
-      "title": "US Futures Edge Higher After S&P 500 ‘Death Cross’ Signals Bearish Trend",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-30/us-futures-steady-after-two-days-of-losses-spurred-death-cross",
-      "summary": "US stocks fell for a third day on Wednesday, pulled lower by declining tech heavy-weights like Nvidia Corp. and Meta Platforms Inc. Volume was light in a holiday-shortened week. Oil prices slid with rising supplies, signaling potential inflation relief ahead.",
-      "published": "Wed, 30 Dec 2026 12:48:36 GMT",
-      "source": "Bloomberg Markets",
-      "matched_tickers": [
-        "GEV",
-        "010120",
-        "NVDA",
-        "META"
-      ],
-      "matched_names": [
-        "GE Vernova",
-        "LS ELECTRIC",
-        "NVIDIA",
-        "Meta"
-      ],
-      "matched_themes": [
-        "power_grid",
-        "semiconductors",
-        "hyperscalers"
-      ]
-    },
-    {
-      "title": "Fed Minutes Show All Officials Supported December Rate Hike",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-30/fed-minutes-show-all-officials-supported-dec-rate-hike-video",
-      "summary": "All Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks.\n“Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks,” minutes of the Federal Open Market Committee’s Dec. 8-9 meeting released Wednesday revealed. Former member of the Boston Federal Reserve says the",
-      "published": "Wed, 30 Dec 2026 20:42:12 GMT",
-      "source": "Bloomberg Markets",
-      "matched_tickers": [
-        "GEV",
+        "TLN",
         "010120"
       ],
       "matched_names": [
         "GE Vernova",
+        "Talen Energy",
         "LS ELECTRIC"
       ],
       "matched_themes": [
@@ -3376,26 +3375,10 @@
       ]
     },
     {
-      "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-      "summary": "Gold posted modest losses after minutes from the Federal Reserve’s December meeting showed nearly all officials anticipated further interest-rate hikes.",
-      "published": "Tue, 29 Dec 2026 23:32:32 GMT",
-      "source": "Bloomberg Markets",
-      "matched_tickers": [
-        "010120"
-      ],
-      "matched_names": [
-        "LS ELECTRIC"
-      ],
-      "matched_themes": [
-        "power_grid"
-      ]
-    },
-    {
-      "title": "Minutes Show All Fed Officials Supported December Rate Hike",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video",
-      "summary": "All Federal Reserve officials supported raising interest rates at their most recent policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks, according to minutes of the Federal Open Market Committee’s Dec. 8-9 meeting. Matthew Boesler has more. (Source: Bloomberg)",
-      "published": "Wed, 30 Dec 2026 19:30:23 GMT",
+      "title": "John Travolta on Saturday Night Fever, Grease & 50 Years in Hollywood | The David Rubenstein Show",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-03/the-david-rubenstein-show-john-travolta-video",
+      "summary": "Actor, writer, director & producer John Travolta, known for his iconic films including Saturday Night Fever, Grease and Pulp Fiction, sits down with David Rubenstein at the Library of Congress. Ahead of receiving the Opperman Foundation's Excellence in Leadership Award, Travolta reflects on his rise to stardom, his famous 1985 White House dance with Princess Diana and his lifelong passion for aviation. He also previews his new film, November 1963, in theatres December 4. Travolta is on this week",
+      "published": "Thu, 03 Dec 2026 13:52:35 GMT",
       "source": "Bloomberg Markets",
       "matched_tickers": [
         "010120"
